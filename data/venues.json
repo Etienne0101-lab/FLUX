@@ -1,0 +1,3538 @@
+{
+ "_meta": {
+  "built": "2026-12-06",
+  "method": "Web research 2026-12-06: every venue verified against at least one fetched public source (venue guides, venue/event listings, directories) evidencing go-go, burlesque, cabaret or dancer-booked dance-night programming. No venue added from memory alone. v1.2.0 (2026-12-06): SLA universe join (66/82 matched, sla_* fields), enrichment pass on 34 medium records (14 upgraded, 3 downgraded, 5 retired, 12 unchanged), borough gap hunts (+16), SLA-candidate verification (+11 promoted of 40 checked).",
+  "total": 108,
+  "by_borough": {
+   "Bronx": 6,
+   "Brooklyn": 24,
+   "Manhattan": 51,
+   "Queens": 24,
+   "Staten Island": 3
+  },
+  "by_category": {
+   "burlesque": 37,
+   "queer-nightlife": 36,
+   "dance-night": 61,
+   "cabaret": 33,
+   "go-go": 23
+  },
+  "active": 96,
+  "closed": 11,
+  "unknown": 1,
+  "confidence": {
+   "medium": 26,
+   "high": 82
+  },
+  "honesty_note": "Evidenced core of venues with public evidence of go-go/burlesque/dance-night programming; NOT the ~25,800 total NYC nightlife establishments.",
+  "version": "1.2.0"
+ },
+ "venues": [
+  {
+   "id": "baad-bronx",
+   "name": "BAAD! Bronx Academy of Arts and Dance",
+   "borough": "Bronx",
+   "neighborhood": "Westchester Square",
+   "address": "2474 Westchester Ave, Bronx, NY 10461",
+   "lat": 40.83825,
+   "lng": -73.8446,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "queer-nightlife"
+   ],
+   "venue_type": "theater",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Queer-led performance space whose BlakTinX series featured Queerly Femmetastic celebrating the legacy of Black burlesque, plus TransVisionaries queer programming, at 2474 Westchester Ave",
+     "source_url": "https://www.broadwayworld.com/article/BAAD-Celebrates-Hispanic-Heritage-Month-With-BlakTinX-Performance-Series-20230920",
+     "source_name": "BroadwayWorld — BAAD! BlakTinX Performance Series",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Burlesque appears as festival programming (BlakTinX / BAAD!Ass Women) rather than a standing weekly show; OUT NYC's fetched Bronx guide also lists BAAD! as the borough's queer-led performance space at this address."
+  },
+  {
+   "id": "club-patron",
+   "name": "Club Patron",
+   "borough": "Bronx",
+   "neighborhood": "Jerome Avenue corridor",
+   "address": "1465 Jerome Ave, Bronx, NY 10452",
+   "lat": 40.84,
+   "lng": -73.9195,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Bronx club listed for La gran fiesta Latin dance-floor parties",
+     "source_url": "https://allevents.in/bronx/this-weekend?ref=cityselect-eventlist-nearby",
+     "source_name": "AllEvents — Things To Do In Bronx",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2028-03-31",
+   "sla_universe_name": "EL PATRON NIGHT CLUB CABARET RESTAURANT INC"
+  },
+  {
+   "id": "jrs-cabaret",
+   "name": "J.R's Cabaret",
+   "borough": "Bronx",
+   "neighborhood": "Wakefield",
+   "address": "1625 E 233rd St, Bronx, NY 10466",
+   "lat": 40.8935,
+   "lng": -73.8495,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "go-go"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Bronx cabaret club listed open in cabaret directory",
+     "source_url": "https://localitybiz.com/new-york/cabaret-dance-performances-in-new-york",
+     "source_name": "LocalityBiz — Cabaret Dance Performances in New York",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": ""
+  },
+  {
+   "id": "salsa-con-fuego",
+   "name": "Salsa Con Fuego",
+   "borough": "Bronx",
+   "neighborhood": "Westchester Square",
+   "address": "1410 Hutchinson River Pkwy, Bronx, NY 10461",
+   "lat": 40.8415,
+   "lng": -73.8455,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Bronx venue listed for live Latin shows and NY's biggest Saturday dance party",
+     "source_url": "https://allevents.in/bronx/this-weekend?ref=cityselect-eventlist-nearby",
+     "source_name": "AllEvents — Things To Do In Bronx",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Salsa Con Fuego's own live-events page advertises current programming (including live comedy every Tuesday), ticket and menu links, and gives the venue's address as 2297 Cedar Ave, Bronx, NY 10468.",
+     "source_name": "Salsa Con Fuego Live (venue's own site)",
+     "source_url": "https://salsaconfuegolive.com/qr/"
+    }
+   ],
+   "socials": {},
+   "website": "https://salsaconfuegolive.com",
+   "confidence": "high",
+   "notes": "ADDRESS MISMATCH — needs correction: the venue's own site gives its address as 2297 Cedar Ave, Bronx, NY 10468, while the record says 1410 Hutchinson River Pkwy, Bronx, NY 10461. The record address appears outdated/wrong; the venue itself is clearly operating."
+  },
+  {
+   "id": "sin-city-cabaret",
+   "name": "Sin City Cabaret",
+   "borough": "Bronx",
+   "neighborhood": "Mott Haven",
+   "address": "2520 Park Ave, Bronx, NY 10451",
+   "lat": 40.8125,
+   "lng": -73.9175,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "go-go"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Bronx cabaret club listed open in cabaret directory",
+     "source_url": "https://localitybiz.com/new-york/cabaret-dance-performances-in-new-york",
+     "source_name": "LocalityBiz — Cabaret Dance Performances in New York",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "id": "solera",
+   "name": "Solera",
+   "borough": "Bronx",
+   "neighborhood": "Port Morris",
+   "address": "125 St Ann's Ave, Bronx, NY 10454",
+   "lat": 40.80393,
+   "lng": -73.91986,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Billed as the only gay nightclub in the Bronx; second-floor club with full bar, dance floor and bottle service, open Thu-Sat nights, grand opening June 20, 2026",
+     "source_url": "https://outnyc.com/bronx.html",
+     "source_name": "OUT NYC — Gay Bronx guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "New venue opened June 2026; Bronx Times covered the opening (that page was blocked to the fetcher, OUT NYC guide fetched instead). Guide advises confirming the night before travel."
+  },
+  {
+   "id": "3-dollar-bill",
+   "name": "3 Dollar Bill",
+   "borough": "Brooklyn",
+   "neighborhood": "East Williamsburg",
+   "address": "260 Meserole St, Brooklyn, NY 11206",
+   "lat": 40.705,
+   "lng": -73.9385,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Brooklyn's premier large queer nightclub, themed parties and drag/live shows",
+     "source_url": "https://www.findlucid.com/articles/nyc-gay-clubs-dance-floors-guide",
+     "source_name": "FindLucid — NYC Gay Clubs: Best Dance Floors",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "3 DOLLAR BILL"
+  },
+  {
+   "id": "animal-nyc",
+   "name": "ANIMAL",
+   "borough": "Brooklyn",
+   "neighborhood": "East Williamsburg",
+   "address": null,
+   "lat": 40.704,
+   "lng": -73.933,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Queer bar/nightclub on Meeker Ave with dance floor, DJs and queer parties",
+     "source_url": "https://gayexpress.co.nz/2026/09/barefoot-days-big-nights-and-the-queer-magic-of-new-york/",
+     "source_name": "Gay Express — Queer Magic of New York",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "ANIMAL's own site presents it as an operating queer bar at 307 Meeker Ave, Brooklyn, with daily hours until 4am and DJ events listed for Dec 6–13, 2026, and publishes its Instagram as @animal.nyc.",
+     "source_name": "ANIMAL (venue's own site)",
+     "source_url": "https://animal.nyc/"
+    }
+   ],
+   "socials": {
+    "instagram": "@animal.nyc"
+   },
+   "website": "https://animal.nyc",
+   "confidence": "high",
+   "notes": "Exact street number not listed in source Record previously had no address: the venue's own site gives 307 Meeker Ave, Brooklyn, NY 11211. Site lists hours Mon–Fri 4pm–4am, Sat–Sun 2pm–4am, and DJ events Dec 6–13, 2026. Instagram handle @animal.nyc is published on the venue's own site.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "Animal"
+  },
+  {
+   "id": "bizarre-bushwick",
+   "name": "Bizarre Bushwick",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "12 Jefferson St, Brooklyn, NY 11206",
+   "lat": 40.7055,
+   "lng": -73.9355,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "burlesque",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Bushwick queer/burlesque bar listed among gone/dormant burlesque rooms",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "A reported history of Bizarre Bar (12 Jefferson Street, Bushwick) recounts that the bar shuttered in September 2019 after employees sued over unpaid wages, and closed immediately, never to reopen.",
+     "source_name": "Queer Happened Here (Substack), reporting incl. Bushwick Daily coverage",
+     "source_url": "https://queerhappenedhere.substack.com/p/when-bushwick-was-bizarre-bar"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only Closure firmly documented: Bizarre shuttered in September 2019 and never reopened."
+  },
+  {
+   "id": "bossa-nova-civic-club",
+   "name": "Bossa Nova Civic Club",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "1271 Myrtle Ave, Brooklyn, NY 11221",
+   "lat": 40.6975,
+   "lng": -73.9275,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Small DJ-driven Bushwick club with strong queer following",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2028-10-31",
+   "sla_universe_name": "BOSSA NOVA"
+  },
+  {
+   "id": "branded-saloon",
+   "name": "Branded Saloon",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Heights",
+   "address": "603 Vanderbilt Ave, Brooklyn, NY 11238",
+   "lat": 40.6785,
+   "lng": -73.9695,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Former Switch n' Play / burlesque home; source states burlesque has ended but bar remains open",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Branded Saloon's own website currently opens with an appeal asking supporters to donate to and share its GoFundMe.",
+     "source_name": "Branded Saloon (venue's own site)",
+     "source_url": "https://brandedsaloon.com/"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "historical only for burlesque; bar active Caution flag: the venue's own website currently leads with a GoFundMe support appeal ('Branded needs your Help!'), suggesting financial distress. Current drag programming (SHE ATE! drag dinner Fridays, BRAG DRUNCH Sundays) was seen in search-result listings but could not be confirmed from a fetched venue-owned page in this pass, so confidence is not raised.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2028-03-31",
+   "sla_universe_name": "BRANDED CATTLE SALOON INC"
+  },
+  {
+   "id": "company-xiv",
+   "name": "Company XIV (Théâtre XIV)",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "383 Troutman St, Brooklyn, NY 11237",
+   "lat": 40.7055,
+   "lng": -73.934,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "theater",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Baroque burlesque theater, Petite Rouge and Nutcracker Rouge runs Thu-Sun",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-09-30",
+   "sla_universe_name": "AMDM PRODUCTIONS LLC"
+  },
+  {
+   "id": "coney-island-usa",
+   "name": "Coney Island USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Coney Island",
+   "address": "1208 Surf Ave, Brooklyn, NY 11224",
+   "lat": 40.5755,
+   "lng": -73.9836,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "theater",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Runs Burlesque at the Beach series, Saturdays in summer season",
+     "source_url": "http://www.coneyisland.com/event?category=Burlesque+at+the+Beach",
+     "source_name": "Coney Island USA — Events",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-10-31",
+   "sla_universe_name": "FREAK BAR"
+  },
+  {
+   "id": "elsewhere",
+   "name": "Elsewhere",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "599 Johnson Ave, Brooklyn, NY 11237",
+   "lat": 40.7095,
+   "lng": -73.9235,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Multi-room venue with legendary queer party nights, rooftop and main hall",
+     "source_url": "https://www.findlucid.com/articles/brooklyn-gay-bars-guide",
+     "source_name": "FindLucid — Brooklyn Gay Bars Guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Cabaret",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "Elsewhere"
+  },
+  {
+   "id": "freddys-bar",
+   "name": "Freddy's Bar",
+   "borough": "Brooklyn",
+   "neighborhood": "South Slope",
+   "address": "627 5th Ave, Brooklyn, NY 11215",
+   "lat": 40.6655,
+   "lng": -73.9918,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Back room hosts weekly Thursday Burlesque in the Back residencies",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2026-12-31",
+   "sla_universe_name": "FREDDY S NEXT BAR LLC"
+  },
+  {
+   "id": "galapagos-art-space",
+   "name": "Galapagos Art Space",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO",
+   "address": "16 Main St, Brooklyn, NY 11201",
+   "lat": 40.7033,
+   "lng": -73.9903,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "other",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Long-running home to burlesque and cabaret in Williamsburg then DUMBO; closed NYC Dec 2014 and moved to Detroit",
+     "source_url": "https://brokelyn.com/dumbo-devolves-galapagos-art-space-closing-moving-detroit/",
+     "source_name": "Brokelyn — Galapagos Art Space closing",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "historical only — closed"
+  },
+  {
+   "id": "good-room",
+   "name": "Good Room",
+   "borough": "Brooklyn",
+   "neighborhood": "Greenpoint",
+   "address": "98 Meserole Ave, Brooklyn, NY 11222",
+   "lat": 40.727,
+   "lng": -73.9525,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Two-room Greenpoint dance club, dance-first nights",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "GOOD ROOM"
+  },
+  {
+   "id": "grace-and-rubys",
+   "name": "Grace and Ruby's",
+   "borough": "Brooklyn",
+   "neighborhood": "Greenpoint",
+   "address": "134 Kingsland Ave, Brooklyn, NY 11222",
+   "lat": 40.7275,
+   "lng": -73.947,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosts Once Bitten monthly themed burlesque, Thursdays",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Directory listings for this address are inconsistent per source; verify address on ticket page",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-06-30",
+   "sla_universe_name": "Talk About"
+  },
+  {
+   "id": "house-of-yes",
+   "name": "House of Yes",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "2 Wyckoff Ave, Brooklyn, NY 11237",
+   "lat": 40.7069,
+   "lng": -73.9336,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "dance-night",
+    "queer-nightlife",
+    "cabaret"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Circus-theatre nightclub; Dirty Circus folds burlesque into aerial/drag Fri/Sat plus dance parties",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "HOUSE OF YES"
+  },
+  {
+   "id": "littlefield",
+   "name": "Littlefield",
+   "borough": "Brooklyn",
+   "neighborhood": "Gowanus",
+   "address": "635 Sackett St, Brooklyn, NY 11217",
+   "lat": 40.6795,
+   "lng": -73.9855,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "queer-nightlife"
+   ],
+   "venue_type": "other",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosts Switch n' Play drag-burlesque collective roughly monthly on Saturdays",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "LITTLEFIELD"
+  },
+  {
+   "id": "lucky-13-saloon",
+   "name": "Lucky 13 Saloon",
+   "borough": "Brooklyn",
+   "neighborhood": "Gowanus",
+   "address": "644 Sackett St, Brooklyn, NY 11217",
+   "lat": 40.6788,
+   "lng": -73.9845,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Metal dive hosting monthly Metal Grade Burlesque",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "LUCKY 13 SALOON"
+  },
+  {
+   "id": "metropolitan-bar",
+   "name": "Metropolitan Bar",
+   "borough": "Brooklyn",
+   "neighborhood": "Williamsburg",
+   "address": "559 Lorimer St, Brooklyn, NY 11211",
+   "lat": 40.7125,
+   "lng": -73.9515,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Williamsburg gay bar since 2002 with weekly themed events and drag performances",
+     "source_url": "https://gaywater.com/blogs/watering-hole-stories/best-gay-bars-nyc",
+     "source_name": "GayWater — Best Gay Bars in NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-05-31",
+   "sla_universe_name": "Metropolitan"
+  },
+  {
+   "id": "our-wicked-lady",
+   "name": "Our Wicked Lady",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "153 Morgan Ave, Brooklyn, NY 11237",
+   "lat": 40.7085,
+   "lng": -73.9345,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "dance-night"
+   ],
+   "venue_type": "bar",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Bushwick bar/venue noted as closed July 2025 in burlesque venue roundup",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "WFUV reported in July 2025 that Our Wicked Lady would close on July 21, 2025, ending a 10-year run, after its landlord refused to allow an ownership transfer.",
+     "source_name": "WFUV",
+     "source_url": "https://wfuv.org/content/our-wicked-ladys-last-days"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only — closed July 2025 Closure firmly documented: the venue closed July 21, 2025 after 10 years at 153 Morgan Ave, after the landlord refused an ownership transfer (its booking arm has continued presenting shows elsewhere).",
+   "sla_license_type": "Temporary retail",
+   "sla_status": "Active",
+   "sla_expiry": "2027-01-27",
+   "sla_universe_name": "Serious Face Ventures LLC"
+  },
+  {
+   "id": "superior-ingredients-74-wythe",
+   "name": "Superior Ingredients (74 Wythe)",
+   "borough": "Brooklyn",
+   "neighborhood": "Williamsburg",
+   "address": "74 Wythe Ave, Brooklyn, NY 11249",
+   "lat": 40.721,
+   "lng": -73.958,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Eventbrite lists Superior Ingredients at 74 Wythe as two nightlife spaces — The Room, a high-energy dance-floor club, and The Roof — with special guest DJs and dancing until 4am",
+     "source_url": "https://www.eventbrite.com/e/superior-ingredients-nye-27-williamsburg-bklyn-tickets-2005302775583",
+     "source_name": "Eventbrite — Superior Ingredients NYE at 74 Wythe",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Public-facing name is Superior Ingredients, the club operating at the SLA-licensed 74 Wythe Ave address (candidate name was the tenant LLC). No go-go evidence found.",
+   "sla_license_type": "Cabaret",
+   "sla_status": "Active",
+   "sla_expiry": "2027-02-28",
+   "sla_universe_name": "74 WYTHE AVE TENANT LLC"
+  },
+  {
+   "id": "the-bell-house",
+   "name": "The Bell House",
+   "borough": "Brooklyn",
+   "neighborhood": "Gowanus",
+   "address": "149 7th St, Brooklyn, NY 11215",
+   "lat": 40.6736,
+   "lng": -73.9965,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "dance-night"
+   ],
+   "venue_type": "other",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Music hall programming includes burlesque and variety shows and themed dance parties; also hosted Wasabassco shows historically",
+     "source_url": "https://www.boxofficeticketsales.com/venues/the-bell-house",
+     "source_name": "Box Office Ticket Sales — The Bell House",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "The Bell House"
+  },
+  {
+   "id": "the-broadway-brooklyn",
+   "name": "The Broadway",
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick",
+   "address": "1272 Broadway, Brooklyn, NY 11221",
+   "lat": 40.692,
+   "lng": -73.93,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosts Diamond Delights monthly burlesque open stage",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "THE BROADWAY"
+  },
+  {
+   "id": "the-brooklyn-monarch",
+   "name": "The Brooklyn Monarch",
+   "borough": "Brooklyn",
+   "neighborhood": "East Williamsburg",
+   "address": "23 Meadow St, Brooklyn, NY 11206",
+   "lat": 40.705,
+   "lng": -73.935,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Reggaeton Warehouse, a 21+ reggaeton dance party with a 360-degree stage in a late-night warehouse setting, is listed at The Brooklyn Monarch, 23 Meadow St, 10pm-4am, among many recurring late-night rave/dance parties at the venue",
+     "source_url": "http://events.extrachill.com/events/reggaeton-warehouse-21-2",
+     "source_name": "Extra Chill Events — Reggaeton Warehouse at The Brooklyn Monarch",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Candidate name THE MONARCH; public-facing name is The Brooklyn Monarch. No go-go/burlesque evidence found.",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2028-09-30",
+   "sla_universe_name": "FRONT BAR - FULL LIQUOR"
+  },
+  {
+   "id": "the-rosemont",
+   "name": "The Rosemont",
+   "borough": "Brooklyn",
+   "neighborhood": "Williamsburg",
+   "address": "63 Montrose Ave, Brooklyn, NY 11206",
+   "lat": 40.7075,
+   "lng": -73.9415,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Williamsburg gay bar/lounge turning nightclub after dark, drag shows and DJ parties",
+     "source_url": "https://www.findlucid.com/articles/brooklyn-gay-bars-guide",
+     "source_name": "FindLucid — Brooklyn Gay Bars Guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "id": "the-way-station",
+   "name": "The Way Station",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Heights",
+   "address": "683 Washington Ave, Brooklyn, NY 11238",
+   "lat": 40.6735,
+   "lng": -73.9625,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Wasabassco venue listed among gone/dormant burlesque rooms",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "historical only",
+   "sla_license_type": "Temporary retail",
+   "sla_status": "Active",
+   "sla_expiry": "2027-06-01",
+   "sla_universe_name": "FARM FRESH DELI 2 INC."
+  },
+  {
+   "id": "union-hall",
+   "name": "Union Hall",
+   "borough": "Brooklyn",
+   "neighborhood": "Park Slope",
+   "address": "702 Union St, Brooklyn, NY 11215",
+   "lat": 40.6775,
+   "lng": -73.9825,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Long-running Wasabassco burlesque venue in Park Slope historically",
+     "source_url": "http://donyc.com/artists/wasabassco-burlesque/past_events",
+     "source_name": "DoNYC — Wasabassco Burlesque past events",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "A current Union Hall calendar lists near-nightly events from Dec 2026 through Mar 2027 at 702 Union St, Brooklyn, categorized as comedy, music & nightlife, and arts & culture; no burlesque events appear.",
+     "source_name": "The Park Sloper — Union Hall calendar",
+     "source_url": "https://parksloper.com/venues/union-hall"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "historical only for burlesque programming; current burlesque booking unconfirmed Venue confirmed operating at 702 Union St, Brooklyn with a dense calendar through Mar 2027, but current programming is comedy, music and arts events — no burlesque programming was found. The record's burlesque tie rests on historical Wasabassco listings only.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "UNION HALL"
+  },
+  {
+   "id": "le-poisson-rouge",
+   "name": "(Le) Poisson Rouge",
+   "borough": "Manhattan",
+   "neighborhood": "Greenwich Village",
+   "address": "158 Bleecker St, New York, NY 10012",
+   "lat": 40.728,
+   "lng": -74.0,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "burlesque",
+    "cabaret",
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "New York Burlesque Festival's Golden Pastie Awards and Supper Club Stage Show, honouring burlesque performers, was held at Le Poisson Rouge, 158 Bleecker St, in October 2025 (also the festival's 2023 closing night)",
+     "source_url": "https://www.broadwayworld.com/off-off-broadway/regional/The-New-York-Burlesque-Festival-4336205",
+     "source_name": "BroadwayWorld — New York Burlesque Festival at Le Poisson Rouge",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "claim": "Music venue and multimedia art cabaret at 158 Bleecker St hosting readings, comedy, film, DJs, parties, theater and burlesque",
+     "source_url": "https://en.wikipedia.org/wiki/(Le)_Poisson_Rouge",
+     "source_name": "Wikipedia — (Le) Poisson Rouge",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Burlesque evidence is festival/recurring-event programming rather than a resident weekly show, hence medium confidence.",
+   "sla_license_type": "Drug Store",
+   "sla_status": "Active",
+   "sla_expiry": "2027-06-30",
+   "sla_universe_name": "CVS/PHARMACY #2058"
+  },
+  {
+   "id": "54-below",
+   "name": "54 Below",
+   "borough": "Manhattan",
+   "neighborhood": "Theater District",
+   "address": "254 W 54th St, New York, NY 10019",
+   "lat": 40.7643,
+   "lng": -73.9835,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Basement cabaret room hosting nightly cabaret concerts by Broadway performers",
+     "source_url": "https://www.instagram.com/reel/Daf8SdBAeo5/",
+     "source_name": "Instagram — NiteLife Exchange cabaret picks",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "54 BELOW"
+  },
+  {
+   "id": "bathtub-gin",
+   "name": "Bathtub Gin",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "132 9th Ave, New York, NY 10011",
+   "lat": 40.7425,
+   "lng": -74.0035,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Speakeasy bar hosting burlesque Tuesdays and Sundays, Wasabassco-built residency",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "BATHTUB GIN"
+  },
+  {
+   "id": "boxers-hk",
+   "name": "Boxers HK",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "735 9th Ave, New York, NY 10019",
+   "lat": 40.763,
+   "lng": -73.9915,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Weekly two-floor dance party featuring go-go dancers and rooftop",
+     "source_url": "https://gathryapp.com/new-york-city/boxers-hk/26-03-05/pre-game-thursdays",
+     "source_name": "Gathry — Pre Game Thursdays at Boxers HK",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "BOXERS HK"
+  },
+  {
+   "id": "boxers-chelsea",
+   "name": "Boxers NYC Chelsea",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "37 W 20th St, New York, NY 10011",
+   "lat": 40.7408,
+   "lng": -73.9925,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "queer-nightlife",
+    "dance-night"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Gay sports bar promoting weekly Thursday go-go event, no cover",
+     "source_url": "https://www.instagram.com/reel/DU160RrDS6f/",
+     "source_name": "Instagram — Boxers Cock Fight go-go event",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2027-10-31",
+   "sla_universe_name": "BASTA PASTA RESTAURANT"
+  },
+  {
+   "id": "city-winery-nyc",
+   "name": "City Winery NYC",
+   "borough": "Manhattan",
+   "neighborhood": "Hudson Square",
+   "address": "155 Varick St, New York, NY 10013",
+   "lat": 40.7265,
+   "lng": -74.0055,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "other",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosted repeated Wasabassco burlesque shows at The Loft; historical only — producer now defunct, current burlesque booking unconfirmed",
+     "source_url": "http://donyc.com/artists/wasabassco-burlesque/past_events",
+     "source_name": "DoNYC — Wasabassco Burlesque past events",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "City Winery's own events page lists a current calendar of live music, comedy and brunch at its New York City location at Pier 57, 25 11th Avenue; no burlesque programming appears on the current calendar.",
+     "source_name": "City Winery (venue's own site)",
+     "source_url": "https://citywinery.com/pages/events/new-york-city"
+    }
+   ],
+   "socials": {},
+   "website": "https://citywinery.com",
+   "confidence": "medium",
+   "notes": "historical only for burlesque programming Venue is operating, but at its Pier 57 location (25 11th Avenue, Chelsea) — the record address 155 Varick St is the former location (flagship relocated to Pier 57 in 2021). The venue's own current calendar is live music, comedy and brunch; no burlesque programming was found. The record's burlesque tie rests on historical Wasabassco listings only, so burlesque relevance is unconfirmed even though the venue itself is active."
+  },
+  {
+   "id": "club-cumming",
+   "name": "Club Cumming",
+   "borough": "Manhattan",
+   "neighborhood": "East Village",
+   "address": "505 E 6th St, New York, NY 10009",
+   "lat": 40.7248,
+   "lng": -73.9835,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret",
+    "queer-nightlife"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Queer cabaret bar hosting Sunday burlesque open stage",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "CLUB CUMMING"
+  },
+  {
+   "id": "dejavu-nyc",
+   "name": "DejaVu Supper Club",
+   "borough": "Manhattan",
+   "neighborhood": "West Village",
+   "address": "394 West St, New York, NY 10014",
+   "lat": 40.7335,
+   "lng": -74.0095,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Restaurant supper club with burlesque during Fri/Sat dinner service, opened late 2025",
+     "source_url": "https://dejavunyc.com/burlesque-dinner-show-nyc/",
+     "source_name": "DejaVu NYC — Burlesque Dinner Show NYC guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2027-07-31",
+   "sla_universe_name": "Dejavu Restaurant"
+  },
+  {
+   "id": "dont-tell-mama",
+   "name": "Don't Tell Mama",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "343 W 46th St, New York, NY 10036",
+   "lat": 40.76,
+   "lng": -73.989,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Piano bar and cabaret rooms recommended as a core NYC cabaret venue",
+     "source_url": "https://www.facebook.com/groups/3135585626680301/permalink/4223022797936573/",
+     "source_name": "Facebook — cabaret venue recommendations thread",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Don't Tell Mama's own show calendar lists multiple cabaret performances on Dec 6–10, 2026 at 343 W 46th Street, including The Comeback Cabaret and Seth's Cabaret Showcase.",
+     "source_name": "Don't Tell Mama (venue's own calendar)",
+     "source_url": "https://shows.donttellmamanyc.com/shows/list/?tribe-bar-date=2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": "https://shows.donttellmamanyc.com",
+   "confidence": "high",
+   "notes": "Venue's own calendar confirms multiple cabaret shows in the current week (Dec 6–10, 2026) at 343 W 46th St.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "DONT TELL MAMA"
+  },
+  {
+   "id": "duane-park",
+   "name": "Duane Park",
+   "borough": "Manhattan",
+   "neighborhood": "NoHo",
+   "address": "308 Bowery, New York, NY 10003",
+   "lat": 40.724911,
+   "lng": -73.992606,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Burlesque supper club, dinner shows with live jazz and aerial acts Thu-Sun",
+     "source_url": "https://dejavunyc.com/burlesque-dinner-show-nyc/",
+     "source_name": "DejaVu NYC — Burlesque Dinner Show NYC guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "id": "eagle-nyc",
+   "name": "Eagle NYC",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "554 W 28th St, New York, NY 10001",
+   "lat": 40.7508,
+   "lng": -74.0015,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Leather bar institution with multiple levels, rooftop and theme dance nights",
+     "source_url": "https://www.findlucid.com/articles/nyc-gay-clubs-dance-floors-guide",
+     "source_name": "FindLucid — NYC Gay Clubs: Best Dance Floors",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Liquor Store",
+   "sla_status": "Active",
+   "sla_expiry": "2027-10-31",
+   "sla_universe_name": "WINEBOOK"
+  },
+  {
+   "id": "ethyls",
+   "name": "Ethyl's",
+   "borough": "Manhattan",
+   "neighborhood": "Upper East Side",
+   "address": "1621 2nd Ave, New York, NY 10028",
+   "lat": 40.7775,
+   "lng": -73.953,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "go-go",
+    "dance-night"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "70s-themed bar with go-go dancers on the bar on weekends",
+     "source_url": "https://mio.travel/p/ethyl-s",
+     "source_name": "Mio Travel — Ethyl's",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Ethyl's own dance-parties page lists December 2026 weekend parties ('Go-Go! Get Down!' / 'Cafe Au Go-Go!') advertising go-go performers, plus Thursday disco parties and a New Year's Eve event.",
+     "source_name": "Ethyl's (venue's own site)",
+     "source_url": "https://www.ethylsalcohol.com/dance-parties/"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.ethylsalcohol.com",
+   "confidence": "high",
+   "notes": "Address discrepancy to resolve: the venue's site/listings place it at 1629 2nd Ave, while the record says 1621 2nd Ave, New York, NY 10028.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "ETHYL'S"
+  },
+  {
+   "id": "flaming-saddles",
+   "name": "Flaming Saddles",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "793 9th Ave, New York, NY 10019",
+   "lat": 40.7645,
+   "lng": -73.989,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Country-western gay saloon where bartenders dance on the bar",
+     "source_url": "https://outnyc.com/hells-kitchen.html",
+     "source_name": "OUT NYC — Gay Bars Hell's Kitchen",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-09-30",
+   "sla_universe_name": "FLAMING SADDLES SALOON"
+  },
+  {
+   "id": "hardware-bar",
+   "name": "Hardware Bar",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "697 10th Ave, New York, NY 10036",
+   "lat": 40.763228,
+   "lng": -73.993088,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hell's Kitchen gay bar with elevated stage for drag and go-go performances",
+     "source_url": "https://www.hardware-bar.com/",
+     "source_name": "Hardware Bar",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "HARDWARE BAR"
+  },
+  {
+   "id": "harlem-nights",
+   "name": "Harlem Nights",
+   "borough": "Manhattan",
+   "neighborhood": "Harlem",
+   "address": "2361 Adam Clayton Powell Jr Blvd, New York, NY 10030",
+   "lat": 40.8205,
+   "lng": -73.9455,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosts Uptown Stripdown, the only monthly burlesque above 96th St",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "HARLEM NIGHTS"
+  },
+  {
+   "id": "headquarters-gentlemens-club",
+   "name": "Headquarters Gentlemen's Club",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "552 W 38th St, New York, NY 10018",
+   "lat": 40.756,
+   "lng": -73.998,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "go-go"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Adult entertainment gentlemen's club at 552 W 38th St (HQ KONY) where erotic dancers work; filming/research location for Anora's strip-club scenes",
+     "source_url": "https://thecinemaholic.com/anora-hq-headquarters/",
+     "source_name": "The Cinemaholic — Is HQ a Real Strip Club in NYC?",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "claim": "Directory listing describes Headquarters as offering the ultimate strip club experience featuring premiere exotic dancers in NYC",
+     "source_url": "https://www.judysbook.com/Headquarters-Gentlemens-Club-Foundations-Clubs-Associations-Etc-newyork-r27860624.htm",
+     "source_name": "Judy's Book — Headquarters Gentlemen's Club",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Night Club. Public-facing name per club's own branding (HQ / Headquarters Gentlemen's Club), not SLA legal name.",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-11-30",
+   "sla_universe_name": "ADDL BAR 2ND FLOOR"
+  },
+  {
+   "id": "highline-ballroom",
+   "name": "Highline Ballroom",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "431 W 16th St, New York, NY 10011",
+   "lat": 40.743,
+   "lng": -74.0045,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "other",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Hosted Wasabassco burlesque shows; listed among gone/dormant burlesque rooms",
+     "source_url": "http://donyc.com/artists/wasabassco-burlesque/past_events",
+     "source_name": "DoNYC — Wasabassco Burlesque past events",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "The Highline Ballroom at 431 West 16th Street closed on February 4, 2019, with The Roots playing the final show; the site is now the club Racket NYC.",
+     "source_name": "Wikipedia — Highline Ballroom",
+     "source_url": "https://en.wikipedia.org/wiki/Highline_Ballroom"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only — closed Closure firmly documented: last show February 4, 2019; the 431 West 16th Street space now operates as Racket NYC.",
+   "sla_license_type": "Grocery Store",
+   "sla_status": "Active",
+   "sla_expiry": "2028-11-30",
+   "sla_universe_name": "Big Apple Market"
+  },
+  {
+   "id": "hoops-cabaret",
+   "name": "Hoops Cabaret",
+   "borough": "Manhattan",
+   "neighborhood": "Midtown",
+   "address": "48 W 33rd St, New York, NY 10001",
+   "lat": 40.749,
+   "lng": -73.9865,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "go-go"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Listed cabaret venue combining sports bar with topless dancer entertainment",
+     "source_url": "https://localitybiz.com/new-york/cabaret-dance-performances-in-new-york",
+     "source_name": "LocalityBiz — Cabaret Dance Performances in New York",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2028-08-31",
+   "sla_universe_name": "HOOPS CABARET AND SPORTS BAR"
+  },
+  {
+   "id": "hotel-chantelle",
+   "name": "Hotel Chantelle",
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "address": "92 Ludlow St, New York, NY 10002",
+   "lat": 40.7175,
+   "lng": -73.9895,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "dance-night"
+   ],
+   "venue_type": "lounge",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Room 69 at Hotel Chantelle listed among gone/dormant burlesque rooms; venue itself is a dance lounge",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Hotel Chantelle's own About page presents the multi-level nightlife venue (rooftop, Belle Room, Bonbonniere nightclub) at 92 Ludlow Street, New York, NY 10002, open Friday and Saturday 5pm–4am.",
+     "source_name": "Hotel Chantelle (venue's own site)",
+     "source_url": "https://www.hotelchantellenyc.com/about.html"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.hotelchantellenyc.com",
+   "confidence": "high",
+   "notes": "historical only for burlesque (Room 69) Status moves from unknown to active. Own site links Instagram, TikTok and Facebook, but the fetched text did not publish handles, so no socials are proposed.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "HOTEL CHANTELLE"
+  },
+  {
+   "id": "hush-hk",
+   "name": "Hush HK",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "348 W 52nd St, New York, NY 10036",
+   "lat": 40.7635,
+   "lng": -73.988,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Weekly parties advertise a go-go squad; former Therapy space, dance parties nightly",
+     "source_url": "https://www.instagram.com/p/DZoBbUSAT42/",
+     "source_name": "Instagram — Hush NYC COMMANDO flyer",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "id": "industry-bar",
+   "name": "Industry Bar",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "355 W 52nd St, New York, NY 10036",
+   "lat": 40.7638,
+   "lng": -73.9885,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hell's Kitchen anchor club listed with go-go dancers, drag shows and dancing",
+     "source_url": "https://resources.pridetravelers.com/guide/gay-new-york-city-travel-guide/pdf",
+     "source_name": "Pride Travelers — Gay NYC Travel Guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2027-08-31",
+   "sla_universe_name": "BECCO"
+  },
+  {
+   "id": "le-bain",
+   "name": "Le Bain",
+   "borough": "Manhattan",
+   "neighborhood": "Meatpacking District",
+   "address": "848 Washington St, New York, NY 10014",
+   "lat": 40.741,
+   "lng": -74.008,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "rooftop",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Rooftop disco at The Standard High Line with resident/guest DJs and dance floor",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "id": "lucky-chengs",
+   "name": "Lucky Cheng's",
+   "borough": "Manhattan",
+   "neighborhood": "Midtown West",
+   "address": "707 8th Ave, New York, NY 10036",
+   "lat": 40.7585,
+   "lng": -73.989,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "queer-nightlife"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Drag cabaret dining institution since 1993, now weekend drag brunch/cabaret at YOTEL/Green Fig space",
+     "source_url": "https://gayhangouts.com/restaurants/ny/newyork/lucky-chengs/",
+     "source_name": "Gay Hangouts — Lucky Cheng's",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Lucky Cheng's own site promotes its weekend drag brunch, states 2026 is its 33rd year, and lists its location as Secret Room, 707 8th Ave, New York, NY 10036.",
+     "source_name": "Lucky Cheng's (venue's own site)",
+     "source_url": "https://luckychengs.com/"
+    }
+   ],
+   "socials": {},
+   "website": "https://luckychengs.com",
+   "confidence": "high",
+   "notes": "Venue has moved repeatedly; current format weekend-only per source The venue's own site confirms it is operating in its 33rd year (2026) with weekend drag brunch, and gives its current location as Secret Room, 707 8th Ave, New York, NY 10036 — matching the record address. An older listing showing 570 10th Ave (Green Fig/YOTEL) appears superseded by the venue's own site."
+  },
+  {
+   "id": "marquee-new-york",
+   "name": "Marquee New York",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "289 10th Ave, New York, NY 10011",
+   "lat": 40.75,
+   "lng": -74.0025,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Big-room Chelsea dance club, touring DJs Wed/Fri/Sat",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "id": "mehanata",
+   "name": "Mehanata Bulgarian Bar",
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "address": "113 Ludlow St, New York, NY 10002",
+   "lat": 40.7195,
+   "lng": -73.9885,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "dance-night"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "LES bar listed as venue for BOUJEE Cabaret & Shibari nights",
+     "source_url": "https://www.eventbrite.co.uk/d/nj--newark/cabaret/",
+     "source_name": "Eventbrite — Cabaret Events Newark/NYC listing",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Mehanata's own site lists the bar at 113 Ludlow St, New York, NY 10002, open Thursday–Saturday 8pm–4am.",
+     "source_name": "Mehanata Bulgarian Bar (venue's own site)",
+     "source_url": "https://mehanata.com/"
+    }
+   ],
+   "socials": {},
+   "website": "https://mehanata.com",
+   "confidence": "high",
+   "notes": "Own site confirms address 113 Ludlow St and hours Thu–Sat 8pm–4am. The site links its Facebook and Instagram pages but the fetched text did not publish handles, so no socials are proposed.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "MEHANATA BULGARIAN BAR"
+  },
+  {
+   "id": "metropolitan-room",
+   "name": "Metropolitan Room",
+   "borough": "Manhattan",
+   "neighborhood": "Flatiron",
+   "address": "34 W 22nd St, New York, NY 10010",
+   "lat": 40.7415,
+   "lng": -73.9925,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret"
+   ],
+   "venue_type": "cabaret",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Cabaret room listed among gone burlesque/cabaret rooms",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Playbill reported the Metropolitan Room closed its 34 West 22nd Street home on September 30, 2017, and later cancelled its planned move to a larger West 29th Street space, with no replacement location in the works.",
+     "source_name": "Playbill",
+     "source_url": "https://playbill.com/article/metropolitan-room-cancels-plans-to-move-to-29th-street-space"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only — closed Closure firmly documented: the room closed its 34 West 22nd Street home on September 30, 2017, and its planned move to a West 29th Street space was cancelled with no new location opened."
+  },
+  {
+   "id": "musica-club-nyc",
+   "name": "Musica Club NYC",
+   "borough": "Manhattan",
+   "neighborhood": "Midtown West",
+   "address": "637 W 50th St, New York, NY 10019",
+   "lat": 40.7635,
+   "lng": -73.991,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Midtown club hosting recurring Red Lace Burlesque Show NYC listings",
+     "source_url": "https://www.eventbrite.com/d/ny--new-york/variety-show/",
+     "source_name": "Eventbrite — Variety Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-12-31",
+   "sla_universe_name": "CIPRIANI 637 LLC"
+  },
+  {
+   "id": "nebula-nyc",
+   "name": "Nebula",
+   "borough": "Manhattan",
+   "neighborhood": "Midtown",
+   "address": "135 W 41st St, New York, NY 10036",
+   "lat": 40.7545,
+   "lng": -73.9865,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Large Midtown DJ club room with nightly dance events",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Cabaret",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "NEBULA"
+  },
+  {
+   "id": "nurse-bettie",
+   "name": "Nurse Bettie",
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "address": "106 Norfolk St, New York, NY 10002",
+   "lat": 40.7189,
+   "lng": -73.9873,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Free weekly Thursday burlesque show running since 2006",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "NURSE BETTIE"
+  },
+  {
+   "id": "parkside-lounge",
+   "name": "Parkside Lounge",
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "address": "317 E Houston St, New York, NY 10002",
+   "lat": 40.7225,
+   "lng": -73.9835,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosted D20 Burlesque, listed among gone/dormant burlesque rooms",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "The Parkside Lounge's own site lists the venue at 317 East Houston Street, New York, NY 10002 with daily hours until 4am, and hosts a D20 Burlesque event page describing shows with drag, burlesque and go-go dancing.",
+     "source_name": "The Parkside Lounge (venue's own site)",
+     "source_url": "https://www.parksidelounge.nyc/calendar/our-flag-means-pride-d20-burlesque-3g8ep"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.parksidelounge.nyc",
+   "confidence": "high",
+   "notes": "historical only for burlesque programming Status moves from unknown to active: the venue's own site presents it at the record address with daily hours and a burlesque series (D20 Burlesque) whose shows feature drag, burlesque and go-go dancing.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "PARKSIDE LOUNGE"
+  },
+  {
+   "id": "posh-hells-kitchen",
+   "name": "Posh / FLEX",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "405 W 51st St, New York, NY 10019",
+   "lat": 40.7648,
+   "lng": -73.9898,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Long-running Hell's Kitchen gay bar strip venue with dancing; original Posh closed 2020, space reopened as FLEX 2023",
+     "source_url": "https://outnyc.com/hells-kitchen.html",
+     "source_name": "OUT NYC — Gay Bars Hell's Kitchen",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Flex Bar NYC's own site lists current opening hours, a weekday happy hour and late-night weekend hours at 405 West 51st Street, New York, confirming the venue at the record address is operating.",
+     "source_name": "Flex Bar NYC (venue's own site)",
+     "source_url": "https://flexbar.nyc/"
+    }
+   ],
+   "socials": {},
+   "website": "https://flexbar.nyc",
+   "confidence": "high",
+   "notes": "Name/status in transition per source The bar at this address now trades as Flex Bar NYC (FLEX); its own site lists current hours (Mon–Thu 4pm–2am, Fri 4pm–4am, Sat 3pm–4am, Sun 3pm–2am) and happy-hour programming at 405 West 51st Street. Caution from a current guide: the old domain flexbarnyc.com has lapsed — the live site is flexbar.nyc.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-04-30",
+   "sla_universe_name": "FLEX"
+  },
+  {
+   "id": "provocateur",
+   "name": "Provocateur",
+   "borough": "Manhattan",
+   "neighborhood": "Meatpacking District",
+   "address": "18 9th Ave, New York, NY 10014",
+   "lat": 40.74,
+   "lng": -74.0065,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "unknown",
+   "evidence": [
+    {
+     "claim": "Hotel Gansevoort nightclub profile lists go-go dancers and international DJs",
+     "source_url": "https://www.nyc.com/bars_clubs_music/provocateur.1032979/amp/",
+     "source_name": "NYC.com — Provocateur profile",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Listing may be dated; status unconfirmed",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2028-02-29",
+   "sla_universe_name": "ADD BAR - ROOF DBA GANSEVOORT HOTEL"
+  },
+  {
+   "id": "ricks-cabaret",
+   "name": "Rick's Cabaret New York",
+   "borough": "Manhattan",
+   "neighborhood": "Midtown",
+   "address": "50 W 33rd St, New York, NY 10001",
+   "lat": 40.749,
+   "lng": -73.986,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "cabaret",
+    "go-go"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Upscale gentlemen's club and steakhouse listed among NYC cabarets",
+     "source_url": "https://www.bestinhood.com/new-york/nightlife/best-cabarets-in-new-york/",
+     "source_name": "BestInHood — Best Cabarets in New York",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Rick's Cabaret's own About page states the club at 50 West 33rd Street, New York, NY 10001 is open 7 days a week until 4AM, with three floors, four stages and a steakhouse.",
+     "source_name": "Rick's Cabaret New York (venue's own site)",
+     "source_url": "https://www.ricksnewyork.com/about-us/"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.ricksnewyork.com",
+   "confidence": "high",
+   "notes": "Own site confirms operation at the record address.",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-08-31",
+   "sla_universe_name": "ADDL BAR 2ND FLOOR"
+  },
+  {
+   "id": "sobs",
+   "name": "SOB's",
+   "borough": "Manhattan",
+   "neighborhood": "Hudson Square",
+   "address": "204 Varick St, New York, NY 10014",
+   "lat": 40.7285,
+   "lng": -74.0055,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Live venue known for salsa, bachata and Latin dance nights",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "S.O.B.'S"
+  },
+  {
+   "id": "sapphire-60",
+   "name": "Sapphire New York (Sapphire 60)",
+   "borough": "Manhattan",
+   "neighborhood": "Upper East Side",
+   "address": "333 E 60th St, New York, NY 10022",
+   "lat": 40.760639,
+   "lng": -73.962304,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "cabaret"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Upper East Side flagship Sapphire room with a calendar of feature-performer appearances, topless dancers, floor dances and VIP rooms",
+     "source_url": "https://www.dontcha.app/clubs/new-york/sapphire/",
+     "source_name": "Don't Cha — Sapphire New York (Sapphire 60)",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "claim": "Premier NYC strip club offering provocative entertainers and top adult stars performing stage shows every weekend",
+     "source_url": "https://chesbrewco.com/best-strip-clubs-in-nyc/",
+     "source_name": "Chesbrewco — Best Strip Clubs in NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Venue's own site (nysapphire.com) could not be opened in this pass, so evidence rests on the two fetched sources above; website left null per fetched-only rule.",
+   "sla_license_type": "Cabaret",
+   "sla_status": "Active",
+   "sla_expiry": "2028-11-30",
+   "sla_universe_name": "SAPPHIRE"
+  },
+  {
+   "id": "somewhere-nowhere",
+   "name": "Somewhere Nowhere",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "112 W 25th St, New York, NY 10001",
+   "lat": 40.7445,
+   "lng": -73.992,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "rooftop",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Rooftop pool venue running weekend nightclub dance nights",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-12-31",
+   "sla_universe_name": "37TH FLOOR - BEER WINE CIDER LIQUOR"
+  },
+  {
+   "id": "spearmint-rhino-nyc",
+   "name": "Spearmint Rhino Gentlemen's Club",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "622 W 47th St, New York, NY 10036",
+   "lat": 40.7625,
+   "lng": -73.997,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "go-go",
+    "cabaret"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Club's own site describes a premier strip club at 622 W 47th St offering five floors of adult entertainment featuring exotic dancers, topless performances and private lap dances, open daily 8pm-4am",
+     "source_url": "https://spearmintrhinonyc.com/",
+     "source_name": "Spearmint Rhino NYC — official site",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": "https://spearmintrhinonyc.com/",
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Food & Beverage Business.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-09-30",
+   "sla_universe_name": "SPEARMINT RHINO GENTLEMEN'S CLUB"
+  },
+  {
+   "id": "splash-bar",
+   "name": "Splash Bar",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": null,
+   "lat": 40.742,
+   "lng": -73.994,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Chelsea gay dance club referenced as closed in 2013; its disco ball survives at The Ritz",
+     "source_url": "https://outxout.com/venue/ritzbarandloungenewyorkcity",
+     "source_name": "Out x Out — Ritz Bar and Lounge",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Gay City News reported Splash's final night on August 11, 2013, closing after 22 years at its 17th Street, Chelsea location.",
+     "source_name": "Gay City News",
+     "source_url": "https://gaycitynews.com/the-closing-of-an-iconic-venue/"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only — closed 2013; address not publicly listed in source Closure now firmly documented: Splash's final night was August 11, 2013, at its 17th Street location in Chelsea (record previously had no address; the venue stood on W 17th St, widely listed as 50 W 17th St)."
+  },
+  {
+   "id": "tao-downtown-nightclub",
+   "name": "TAO Downtown Nightclub",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "92 9th Ave, New York, NY 10011",
+   "lat": 40.7405,
+   "lng": -74.003,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Chelsea DJ nightclub under TAO Downtown restaurant, nightly tickets/tables",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Tao Group's official site lists a TAO Downtown Nightclub event on Saturday, December 5, 2026 (11pm–4am) at 92 9th Avenue, New York, 10011, with tickets and table reservations on sale.",
+     "source_name": "Tao Group Hospitality (operator's official site)",
+     "source_url": "https://taogroup.com/event/12-5-2026-saturdays-tao-downtown-nightclub/"
+    }
+   ],
+   "socials": {},
+   "website": "https://taogroup.com",
+   "confidence": "high",
+   "notes": "Operator's official site lists current ticketed nightclub events at the record address."
+  },
+  {
+   "id": "the-box-nyc",
+   "name": "The Box",
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "address": "189 Chrystie St, New York, NY 10002",
+   "lat": 40.722,
+   "lng": -73.9915,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret",
+    "dance-night"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Late-night variety room Wed-Sat with provocative burlesque-style acts, reservation only",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "THE BOX"
+  },
+  {
+   "id": "the-duplex",
+   "name": "The Duplex",
+   "borough": "Manhattan",
+   "neighborhood": "West Village",
+   "address": "61 Christopher St, New York, NY 10014",
+   "lat": 40.7339,
+   "lng": -74.0023,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "queer-nightlife"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "West Village piano bar and cabaret theater with drag and sing-along nights",
+     "source_url": "https://www.bestinhood.com/new-york/nightlife/best-cabarets-in-new-york/",
+     "source_name": "BestInHood — Best Cabarets in New York",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "THE DUPLEX"
+  },
+  {
+   "id": "the-green-room-42",
+   "name": "The Green Room 42",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "570 10th Ave, New York, NY 10036",
+   "lat": 40.759066,
+   "lng": -73.995488,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Cabaret venue inside YOTEL hosting The Lineup variety cabaret and concerts",
+     "source_url": "https://www.thegreenroom42.com/",
+     "source_name": "The Green Room 42",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Hotel",
+   "sla_status": "Active",
+   "sla_expiry": "2028-01-31",
+   "sla_universe_name": "NYC LLC DBA: YOTEL NY STUDIO & GREEN FIG"
+  },
+  {
+   "id": "laurie-beechman-theatre",
+   "name": "The Laurie Beechman Theatre",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "407 W 42nd St, New York, NY 10036",
+   "lat": 40.758,
+   "lng": -73.9936,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "90-seat cabaret room booking burlesque nights including Nerdlesque events",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-02-28",
+   "sla_universe_name": "THE WESTSIDE THEATRE"
+  },
+  {
+   "id": "mckittrick-hotel",
+   "name": "The McKittrick Hotel",
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea",
+   "address": "530 W 27th St, New York, NY 10001",
+   "lat": 40.7505,
+   "lng": -74.0034,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "theater",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Hosted Bartschland Follies cabaret-burlesque and Sleep No More; closed Jan 2025",
+     "source_url": "https://en.wikipedia.org/wiki/McKittrick_Hotel",
+     "source_name": "Wikipedia — McKittrick Hotel",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only — closed Jan 2025; building later reopened under new management",
+   "sla_license_type": "Temporary retail",
+   "sla_status": "Active",
+   "sla_expiry": "2027-03-02",
+   "sla_universe_name": "WST27 LLC and Oberon Twenty-Seven LLC"
+  },
+  {
+   "id": "the-monster",
+   "name": "The Monster",
+   "borough": "Manhattan",
+   "neighborhood": "West Village",
+   "address": "80 Grove St, New York, NY 10014",
+   "lat": 40.7337,
+   "lng": -74.0005,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "West Village LGBTQ bar listing includes go-go dancers, DJs and dance floor",
+     "source_url": "https://www.gaypinkspots.com/listing/the-monster-ny.html",
+     "source_name": "Gay Pink Spots — The Monster",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2028-02-29",
+   "sla_universe_name": "ADDL BAR BASEMENT"
+  },
+  {
+   "id": "red-room-kgb",
+   "name": "The Red Room at KGB Bar",
+   "borough": "Manhattan",
+   "neighborhood": "East Village",
+   "address": "85 E 4th St, New York, NY 10003",
+   "lat": 40.7255,
+   "lng": -73.99,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "East Village room listed among NYC's best burlesque venues for old-school glamour shows",
+     "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0LAYnBYShqyL7y4LUC2v3nUf2d9dZoj8u1jCQ4AuVKFZaGsnLStkg5S1wcVcwgAnAl&id=61594817285846",
+     "source_name": "Facebook — Shout NY best burlesque guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-03-31",
+   "sla_universe_name": "K G B BAR"
+  },
+  {
+   "id": "the-ritz-bar-and-lounge",
+   "name": "The Ritz Bar and Lounge",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "369 W 46th St, New York, NY 10036",
+   "lat": 40.7605,
+   "lng": -73.9895,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Two-level gay bar with upstairs stage hosting drag and go-go dancers, reopened May 2025",
+     "source_url": "https://outxout.com/venue/ritzbarandloungenewyorkcity",
+     "source_name": "Out x Out — Ritz Bar and Lounge",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-07-31",
+   "sla_universe_name": "EMH 2024 Inc"
+  },
+  {
+   "id": "the-slipper-room",
+   "name": "The Slipper Room",
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "address": "167 Orchard St, New York, NY 10002",
+   "lat": 40.7223,
+   "lng": -73.9887,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Long-running burlesque and variety room, multiple sets Fri/Sat plus Slippery Sundays",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "THE SLIPPER ROOM"
+  },
+  {
+   "id": "therapy-nyc",
+   "name": "Therapy NYC",
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "address": "348 W 52nd St, New York, NY 10036",
+   "lat": 40.7635,
+   "lng": -73.988,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife",
+    "cabaret"
+   ],
+   "venue_type": "lounge",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Two-floor lounge known for drag and cocktails; closed 2020, space now Hush HK",
+     "source_url": "https://resources.pridetravelers.com/guide/gay-new-york-city-travel-guide/pdf",
+     "source_name": "Pride Travelers — Gay NYC Travel Guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "historical only — closed"
+  },
+  {
+   "id": "under-st-marks",
+   "name": "Under St. Marks",
+   "borough": "Manhattan",
+   "neighborhood": "East Village",
+   "address": "94 St Marks Pl, New York, NY 10009",
+   "lat": 40.727,
+   "lng": -73.984,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "theater",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "FRIGID black-box hosting Sins & Stardust and other burlesque monthlies",
+     "source_url": "https://happy-hour.nyc/deals/best-burlesque-shows-nyc",
+     "source_name": "Happy Hour NYC — Best Burlesque Shows NYC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-04-30",
+   "sla_universe_name": "HORSE TRADE"
+  },
+  {
+   "id": "vivid-cabaret",
+   "name": "Vivid Cabaret",
+   "borough": "Manhattan",
+   "neighborhood": "Midtown",
+   "address": "61 W 37th St, New York, NY 10018",
+   "lat": 40.7515,
+   "lng": -73.9865,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "cabaret",
+    "go-go"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Listed in NYC cabaret-club directory",
+     "source_url": "https://localitybiz.com/new-york/cabaret-dance-performances-in-new-york",
+     "source_name": "LocalityBiz — Cabaret Dance Performances in New York",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Vivid Cabaret's own site publishes event pages dated December 2026 for its club at 61 West 37th St, New York, NY 10018, describing three floors, four stages and entertainers.",
+     "source_name": "Vivid Cabaret NY (venue's own site)",
+     "source_url": "https://www.vividcabaretny.com/event/ThursdayNightFootball_23222/"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.vividcabaretny.com",
+   "confidence": "high",
+   "notes": "Directory-only evidence Status moves from unknown to active: the venue's own site is publishing current (Dec 2026) event pages for the record address.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "VIVID CABARET"
+  },
+  {
+   "id": "albatross-bar",
+   "name": "Albatross Bar",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "36-19 24th Ave, Astoria, NY 11103",
+   "lat": 40.773,
+   "lng": -73.9145,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Astoria's long-running gay bar with drag, karaoke and dance calendar",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Albatross Bar's own events page lists weekly programming including Drag Bingo on Tuesdays, karaoke Fridays, two free live drag shows every Saturday, and Sunday bingo.",
+     "source_name": "Albatross Bar (venue's own site)",
+     "source_url": "https://www.albatrossastoria.com/events"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.albatrossastoria.com",
+   "confidence": "high",
+   "notes": "Evidence is drag/dance programming, not go-go specifically Own events page confirms weekly drag programming. No social handle is proposed: the site directs patrons to its social media but the fetched page text did not publish a handle.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "ALBATROSS BAR"
+  },
+  {
+   "id": "amazura",
+   "name": "Amazura",
+   "borough": "Queens",
+   "neighborhood": "Jamaica",
+   "address": "91-12 144th Pl, Jamaica, NY 11435",
+   "lat": 40.70017,
+   "lng": -73.81037,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "other",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Event hall booked by promoters for Caribbean, Latin and R&B nights on select dates",
+     "source_url": "https://clubsinny.com/blog/queens-clubs",
+     "source_name": "Clubs in NY — Clubs in Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Large concert/event hall rather than a weekly club; promoter nights listed into December 2026 per the same guide's venue index."
+  },
+  {
+   "id": "basement-ny",
+   "name": "BASEMENT",
+   "borough": "Queens",
+   "neighborhood": "Maspeth",
+   "address": "52-19 Flushing Ave, Maspeth, NY 11378",
+   "lat": 40.7175,
+   "lng": -73.915,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Maspeth techno club open Fri/Sat late, serious dance floor",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "(BASEMENT)"
+  },
+  {
+   "id": "club-evolution",
+   "name": "Club Evolution",
+   "borough": "Queens",
+   "neighborhood": "Jackson Heights",
+   "address": "76-19 Roosevelt Ave, Jackson Heights, NY 11372",
+   "lat": 40.74725,
+   "lng": -73.88882,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Once the big dance club at 76-19 Roosevelt Ave on the Jackson Heights Latino gay strip; has closed",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Historical only — closed. Older directories describe a large Latin gay nightclub with multiple dance floors and weekly drag shows.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-06-30",
+   "sla_universe_name": "CLUB EVOLUTION"
+  },
+  {
+   "id": "code-astoria",
+   "name": "Code Astoria",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "20-30 Steinway St, Astoria, NY 11105",
+   "lat": 40.77596,
+   "lng": -73.90269,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Plays Latin, hip-hop and top 40 from Friday to Sunday and some Thursdays, with guest list and table bookings",
+     "source_url": "https://clubsinny.com/blog/queens-clubs",
+     "source_name": "Clubs in NY — Clubs in Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Former Central Lounge space; Eventbrite listings for its All Star Saturdays and Top Tier Sundays parties at this address corroborate weekly dance nights.",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "2027-08-31",
+   "sla_universe_name": "CENTRAL HOSPITALITY INC"
+  },
+  {
+   "id": "culture-lab-lic",
+   "name": "Culture Lab LIC",
+   "borough": "Queens",
+   "neighborhood": "Long Island City",
+   "address": "5-25 46th Ave, Long Island City, NY 11101",
+   "lat": 40.74726,
+   "lng": -73.95418,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "cabaret"
+   ],
+   "venue_type": "theater",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosts The Cabaret Burlesque's Twist & Tease, a cabaret and burlesque evening of solo and ensemble performances, at 5-25 46th Ave",
+     "source_url": "https://events.humanitix.com/twist-and-tease",
+     "source_name": "Humanitix — Twist & Tease at Culture Lab LIC",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Recurring partnership: the same troupe's Emerald Enchanted ran multiple weekends in May 2026 at this address per additional Humanitix/City Guide listings.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2028-08-31",
+   "sla_universe_name": "CULTURE LAB LIC"
+  },
+  {
+   "id": "friends-tavern",
+   "name": "Friend's Tavern",
+   "borough": "Queens",
+   "neighborhood": "Jackson Heights",
+   "address": "78-11 Roosevelt Ave, Jackson Heights, NY 11372",
+   "lat": 40.7485,
+   "lng": -73.89,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Oldest gay bar in Queens, anchor of Jackson Heights Latino gay nightlife",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Evidence is dance/drag scene context rather than a named dancer program",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "FRIEND'S TAVERN"
+  },
+  {
+   "id": "h0l0",
+   "name": "H0L0",
+   "borough": "Queens",
+   "neighborhood": "Ridgewood",
+   "address": "1090 Wyckoff Ave, Ridgewood, NY 11385",
+   "lat": 40.69434,
+   "lng": -73.90214,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "DIY techno, house and experimental club running since 2017, with long parties including Honcho takeovers running 3pm to 7am",
+     "source_url": "https://clubsinny.com/blog/queens-clubs",
+     "source_name": "Clubs in NY — Clubs in Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Sits below/behind The Deep End on Wyckoff Ave at the Ridgewood-Bushwick border; distinct venue from BASEMENT (already in DB)."
+  },
+  {
+   "id": "hombres-lounge",
+   "name": "Hombres Lounge",
+   "borough": "Queens",
+   "neighborhood": "Jackson Heights",
+   "address": "85-28 37th Ave, Jackson Heights, NY 11372",
+   "lat": 40.7505,
+   "lng": -73.8795,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "lounge",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Jackson Heights lounge where cumbia, reggaeton and go-go dancers are the house style",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "HOMBRES LOUNGE"
+  },
+  {
+   "id": "icon-astoria",
+   "name": "Icon Astoria",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "31-84 33rd St, Astoria, NY 11106",
+   "lat": 40.761638,
+   "lng": -73.923778,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Astoria gay club packing dancing, drag and go-go boys on weekends since 2017",
+     "source_url": "https://gayhangouts.com/bars/ny/newyork/icon-bar/",
+     "source_name": "Gay Hangouts — Icon Bar Astoria",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Wholesale Wine",
+   "sla_status": "Active",
+   "sla_expiry": "2029-11-30",
+   "sla_universe_name": "CLASSIC WINES, INC."
+  },
+  {
+   "id": "kiss-entertainment",
+   "name": "Kiss Lounge (Kiss Entertainment)",
+   "borough": "Queens",
+   "neighborhood": "Richmond Hill",
+   "address": "130-35 91st Ave, Richmond Hill, NY 11418",
+   "lat": 40.693,
+   "lng": -73.828,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Eventbrite lists recurring Big Room Saturdays at Kiss Nightclub, 130-35 91st Ave — billed as a Caribbean dance party with named weekly DJs (Power 105 / Hot 97 DJs), 8pm-4am, 21+, plus recurring VIP Sundays",
+     "source_url": "https://www.eventbrite.com/e/big-room-saturdays-the-sexiest-caribbean-dance-party-tickets-2004412278081",
+     "source_name": "Eventbrite — Big Room Saturdays at Kiss Lounge",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Dance-night promotion on the same basis as existing DB dance-night clubs (recurring booked DJ dance parties); no go-go/burlesque evidence found, so no go-go category."
+  },
+  {
+   "id": "knockdown-center",
+   "name": "Knockdown Center",
+   "borough": "Queens",
+   "neighborhood": "Maspeth",
+   "address": "52-19 Flushing Ave, Maspeth, NY 11378",
+   "lat": 40.71518,
+   "lng": -73.91357,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "other",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Former glass factory with four spaces for house, techno, pop, art and performance, plus The Ruins outdoor space in summer",
+     "source_url": "https://clubsinny.com/blog/queens-clubs",
+     "source_name": "Clubs in NY — Clubs in Queens guide",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "claim": "Dice lists a full calendar of dance-music nights at Knockdown Center, 52-19 Flushing Ave, including Horse Meat Disco (queer disco party) and Tiki Disco, plus techno/house club nights into 2027",
+     "source_url": "https://dice.fm/venue/knockdown-center-e776",
+     "source_name": "Dice — Knockdown Center tickets and events",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "BASEMENT (already in DB) is the basement club under this venue with its own entrance; Knockdown Center is the parent venue and is listed separately. Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Distinct venue/programming from BASEMENT, the techno club in the same building already in the DB at this address — main-hall and Ruins dance parties are booked under the Knockdown Center name. No go-go evidence found.",
+   "sla_license_type": "Cabaret",
+   "sla_status": "Active",
+   "sla_expiry": "2028-04-30",
+   "sla_universe_name": "KNOCKDOWN CENTER"
+  },
+  {
+   "id": "kween-astoria",
+   "name": "Kween",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "34-01 30th Ave, Astoria, NY 11103",
+   "lat": 40.7645,
+   "lng": -73.9205,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Astoria restaurant-bar built around drag brunch and late bar/dance nights",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "accessed_date": "2026-12-06",
+     "claim": "Kween's own site advertises its drag brunch as a 2026 GLAM Award winner running Saturdays and Sundays, and lists bar hours Mon–Fri 4pm–4am and weekends 12pm–4am.",
+     "source_name": "Kween Astoria (venue's own site)",
+     "source_url": "https://www.kweenastoria.com/"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.kweenastoria.com",
+   "confidence": "high",
+   "notes": "Address discrepancy to resolve: the venue site's header gives 34-10 30th Ave, Queens, NY 11103, while the record says 34-01 30th Ave (the site footer also shows a 31-84 33rd Street address). No Instagram handle proposed: the site links Instagram but the fetched text did not show the handle.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "KWEEN"
+  },
+  {
+   "id": "la-boom",
+   "name": "La Boom",
+   "borough": "Queens",
+   "neighborhood": "Woodside",
+   "address": "56-15 Northern Blvd, Woodside, NY 11377",
+   "lat": 40.75385,
+   "lng": -73.90451,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "closed",
+   "evidence": [
+    {
+     "claim": "Woodside Latin dance club closed since its last listed show on Aug 8, 2025; building marketed for sale and the club is not operating",
+     "source_url": "https://clubsinny.com/blog/queens-clubs",
+     "source_name": "Clubs in NY — Clubs in Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Historical only — closed Aug 2025. Was one of Queens' marquee big-room Latin nightclubs (reggaeton/salsa/bachata nights); some ticket sites still list future dates the guide warns against buying."
+  },
+  {
+   "id": "mansions",
+   "name": "Mansions",
+   "borough": "Queens",
+   "neighborhood": "Ridgewood",
+   "address": "46-63 Metropolitan Ave, Ridgewood, NY 11385",
+   "lat": 40.7148,
+   "lng": -73.92318,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Natural wine bar with a foggy dance room and patio; closed briefly in early 2026 and reopened in April",
+     "source_url": "https://clubsinny.com/blog/queens-clubs",
+     "source_name": "Clubs in NY — Clubs in Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Geocoder matched a neighboring house number on Metropolitan Ave, so coordinates are neighborhood-level.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2028-03-31",
+   "sla_universe_name": "MANSIONS"
+  },
+  {
+   "id": "melrose-ballroom",
+   "name": "Melrose Ballroom",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "36-08 33rd St, Astoria, NY 11106",
+   "lat": 40.756,
+   "lng": -73.923,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Eventbrite lists a late-night DJ dance party at Melrose Ballroom, 36-08 33rd St, on 4 Dec 2026 (Bollywood Bhangra Night, 10pm-2am, packed dance floor, full bar/VIP bottle service), alongside other recurring DJ dance parties such as its Thanksgiving Eve dance night",
+     "source_url": "https://www.eventbrite.com/e/nyc-bollywood-bhangra-night-ft-dj-browny-melrose-ballroom-tickets-2005111804383",
+     "source_name": "Eventbrite — NYC Bollywood Bhangra Night at Melrose Ballroom",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Cabaret. Multi-use event ballroom whose public nightlife programming is recurring booked DJ dance parties; no go-go/burlesque evidence found. Candidate address 3608 33rd St is the same address written 36-08 33rd St in listings.",
+   "sla_license_type": "Cabaret",
+   "sla_status": "Active",
+   "sla_expiry": "2027-10-31",
+   "sla_universe_name": "MELROSE BALLROOM"
+  },
+  {
+   "id": "nyc-gentlemens-club",
+   "name": "NYC Gentlemen's Club",
+   "borough": "Queens",
+   "neighborhood": "Woodside",
+   "address": "26-50 Brooklyn Queens Expy W, Woodside, NY 11377",
+   "lat": 40.761557,
+   "lng": -73.902334,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Club's own site says it presents feature entertainers including award-winning dancers and presents beautiful girls/entertainers, two minutes from LaGuardia, with VIP/bottle service",
+     "source_url": "http://www.nycgentlemensclub.com/",
+     "source_name": "NYC Gentlemen's Club — official site",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": "http://www.nycgentlemensclub.com/",
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Restaurant. Address as listed in candidate/SLA data (26-50 Brooklyn Queens Expy) matches the club's own listing (26-50 Brooklyn Queens Expy W).",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2027-02-28",
+   "sla_universe_name": "NYC GENTLEMEN'S CLUB"
+  },
+  {
+   "id": "nowadays",
+   "name": "Nowadays",
+   "borough": "Queens",
+   "neighborhood": "Ridgewood",
+   "address": "56-06 Cooper Ave, Ridgewood, NY 11385",
+   "lat": 40.6925,
+   "lng": -73.9025,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Ridgewood house/techno venue with backyard, long DJ sets and Sunday dancing",
+     "source_url": "https://stageandstreetnyc.com/night-out/nightclubs/",
+     "source_name": "Stage and Street NYC — Best Dance Clubs",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "NOWADAYS"
+  },
+  {
+   "id": "qed-astoria",
+   "name": "Q.E.D. Astoria",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "27-16 23rd Ave, Astoria, NY 11105",
+   "lat": 40.77551,
+   "lng": -73.91493,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque"
+   ],
+   "venue_type": "theater",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Hosts the Astoria Burlesque Open Stage, a recurring open-stage burlesque night where new performers test acts, with tipping dollars encouraged",
+     "source_url": "http://nyc-shows.brooklynvegan.com/events/2025/12/28/astoria-burlesque-open-stage-tickets",
+     "source_name": "Brooklyn Vegan NYC Shows — Astoria Burlesque Open Stage at Q.E.D.",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Address from the BroadwayWorld Q.E.D. venue listing. The same producer's Black Lantern Cabaret at Q.E.D. appears in Astoria Live's Halloween 2026 calendar.",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-07-31",
+   "sla_universe_name": "QED Astoria"
+  },
+  {
+   "id": "ritmos-60",
+   "name": "Ritmos 60",
+   "borough": "Queens",
+   "neighborhood": "Astoria",
+   "address": "32-23 Steinway St, Astoria, NY 11103",
+   "lat": 40.75841,
+   "lng": -73.91927,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Historic Colombian hotspot in Astoria hosting recurring Latin party nights (Ritmos Bacano: salsa, vallenato and reggaeton) at 32-23 Steinway St, per its Eventbrite event listings",
+     "source_url": "https://www.eventbrite.com/e/ritmos-bacano-colombian-salsa-vallenato-reggaeton-party-nyc-tickets-2000278675364",
+     "source_name": "Eventbrite — Ritmos Bacano at Ritmos 60",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Dance nights run with promoter Perreo Parrty (Noche de Parranda series); doors listed 5pm-4am on event pages.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2028-02-29",
+   "sla_universe_name": "Boathouse Rooftop"
+  },
+  {
+   "id": "sanger-hall",
+   "name": "Sanger Hall",
+   "borough": "Queens",
+   "neighborhood": "Sunnyside",
+   "address": "48-20 Skillman Ave, Sunnyside, NY 11104",
+   "lat": 40.74603,
+   "lng": -73.91552,
+   "geo_precision": "exact",
+   "categories": [
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Community-minded Sunnyside bar known for trivia, queer open mics and LGBTQ+ gatherings; described as a queer-friendly bar with regular LGBTQ+ nights",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens guide",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Evidence is LGBTQ+ nights/open-mic programming rather than a named dancer program; included at medium confidence on the queer-nightlife category only.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2028-01-31",
+   "sla_universe_name": "SANGER HALL"
+  },
+  {
+   "id": "the-deep-end",
+   "name": "The Deep End",
+   "borough": "Queens",
+   "neighborhood": "Ridgewood",
+   "address": "10-80 Wyckoff Ave, Ridgewood, NY 11385",
+   "lat": 40.69433,
+   "lng": -73.90281,
+   "geo_precision": "exact",
+   "categories": [
+    "burlesque",
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Events lineup features Caribbean burlesque, queer dance parties and witchy circus parties after a 2026 revamp",
+     "source_url": "https://www.business.nyctourism.com/places/the-deep-end/",
+     "source_name": "NYC Tourism + Conventions — The Deep End",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "high",
+   "notes": "Queer cantina/bar above the H0L0 space on Wyckoff Ave; OUT NYC's fetched Queens guide also names it Ridgewood's best-known queer-friendly bar.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2026-12-31",
+   "sla_universe_name": "THE DEEP END"
+  },
+  {
+   "id": "vanity-queens",
+   "name": "Vanity Gentlemen's Lounge",
+   "borough": "Queens",
+   "neighborhood": "Elmhurst",
+   "address": "77-14 Queens Blvd, Elmhurst, NY 11373",
+   "lat": 40.738029,
+   "lng": -73.88569,
+   "geo_precision": "exact",
+   "categories": [
+    "go-go",
+    "cabaret"
+   ],
+   "venue_type": "club",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Venue's own site bills it as Queens' premier gentlemen's lounge / Vanity Cabaret Queens at 77-14 Queens Boulevard, with stunning entertainers and VIP sections, open nightly 10pm-4am",
+     "source_url": "https://www.vanityqueens.com/",
+     "source_name": "Vanity Cabaret Queens — official site",
+     "accessed_date": "2026-12-06"
+    },
+    {
+     "claim": "Queens bachelor-party guide lists Vanity Gentlemen's Lounge at 77-14 Queens Blvd among Queens gentlemen's clubs, with party packages and bottle service",
+     "source_url": "https://www.sweetsofnyc.com/sweet-talk/bachelor-party-queens-how-clubs-handle-groups/",
+     "source_name": "Sweets of NYC — Bachelor Party Queens",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": "https://www.vanityqueens.com/",
+   "confidence": "high",
+   "notes": "Promoted v1.2.0 from SLA universe candidate; license type Night Club. Public-facing name Vanity Gentlemen's Lounge / Vanity Cabaret Queens.",
+   "sla_license_type": "Night Club",
+   "sla_status": "Active",
+   "sla_expiry": "2028-06-30",
+   "sla_universe_name": "VANITY"
+  },
+  {
+   "id": "viva-la-heights",
+   "name": "Viva La Heights",
+   "borough": "Queens",
+   "neighborhood": "Jackson Heights",
+   "address": "78-13 Roosevelt Ave, Jackson Heights, NY 11372",
+   "lat": 40.7485,
+   "lng": -73.8895,
+   "geo_precision": "neighborhood",
+   "categories": [
+    "dance-night",
+    "queer-nightlife"
+   ],
+   "venue_type": "bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Late-night Latin dance bar next to Friend's Tavern with DJs, dancers and drag",
+     "source_url": "https://outnyc.com/queens.html",
+     "source_name": "OUT NYC — Gay Bars Queens",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "",
+   "sla_license_type": "Food & Beverage Business",
+   "sla_status": "Active",
+   "sla_expiry": "2027-09-30",
+   "sla_universe_name": "FRIEND'S TAVERN"
+  },
+  {
+   "id": "boulevard-lounge",
+   "name": "Boulevard Lounge",
+   "borough": "Staten Island",
+   "neighborhood": "New Dorp",
+   "address": "2636 Hylan Blvd, Suite 115, Staten Island, NY 10306",
+   "lat": 40.56683,
+   "lng": -74.11072,
+   "geo_precision": "exact",
+   "categories": [
+    "dance-night"
+   ],
+   "venue_type": "lounge",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Venue's own site programs live DJs from 9pm on Fridays and Saturdays, with the room turning to DJs, dancing and bottle service after 10pm",
+     "source_url": "https://boulevardloungeny.com/",
+     "source_name": "Boulevard Lounge — official site",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": "https://boulevardloungeny.com/",
+   "confidence": "medium",
+   "notes": "Cocktail/hookah lounge format; dance programming is DJ-led weekend nights rather than booked dancer shows.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2026-12-31",
+   "sla_universe_name": "ALAMO DRAFTHOUSE CINEMA"
+  },
+  {
+   "id": "tens-cabaret",
+   "name": "Ten's Cabaret",
+   "borough": "Staten Island",
+   "neighborhood": "Charleston",
+   "address": "2945 Arthur Kill Rd, Staten Island, NY 10309",
+   "lat": 40.5335,
+   "lng": -74.2375,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "go-go"
+   ],
+   "venue_type": "cabaret",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Staten Island cabaret listed top-rated and open in cabaret directory",
+     "source_url": "https://localitybiz.com/new-york/cabaret-dance-performances-in-new-york",
+     "source_name": "LocalityBiz — Cabaret Dance Performances in New York",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Only evidenced dancer venue found for Staten Island",
+   "sla_license_type": "Additional Bar",
+   "sla_status": "Active",
+   "sla_expiry": "",
+   "sla_universe_name": "TEN'S CABARET"
+  },
+  {
+   "id": "z-two",
+   "name": "Z Two",
+   "borough": "Staten Island",
+   "neighborhood": "Charleston",
+   "address": "2925 Veterans Rd W, Staten Island, NY 10309",
+   "lat": 40.52736,
+   "lng": -74.23064,
+   "geo_precision": "exact",
+   "categories": [
+    "cabaret",
+    "dance-night"
+   ],
+   "venue_type": "restaurant-bar",
+   "status": "active",
+   "evidence": [
+    {
+     "claim": "Recurring Luscious Lola drag dinner show: buffet dinner, bingo and dancing with DJ, 7pm seating / 8pm show, at Z Two, 2925 Veterans Road, Staten Island",
+     "source_url": "https://www.instagram.com/p/DeKqhS-jCCQ/",
+     "source_name": "Instagram — Luscious Lola Z-Two dinner show flyer (Nov 20, 2026 date)",
+     "accessed_date": "2026-12-06"
+    }
+   ],
+   "socials": {},
+   "website": null,
+   "confidence": "medium",
+   "notes": "Listed elsewhere as Z-Two Restaurant & Lounge. Same drag dinner/bingo/dancing format advertised repeatedly across 2025-2026 (Mar, May, Jul, Oct, Nov dates), so treated as recurring programming, not a one-off.",
+   "sla_license_type": "Restaurant",
+   "sla_status": "Active",
+   "sla_expiry": "2027-06-30",
+   "sla_universe_name": "Z - TWO"
+  }
+ ]
+}

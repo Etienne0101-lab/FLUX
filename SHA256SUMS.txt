@@ -1,0 +1,4 @@
+7c1b633c5f9a9ed0d6fba1a4f518bf4632b100c2291111b06d2fefd5ac366590  apps/FluxApp-1.2.0-debug.apk
+5caa698baeb70afa1a5b5f0b267b2f054bb7ce93f55c1edc401a4acfec93d082  apps/FluxApp-1.2.0-release.apk
+f1235aacb5411a12bbad9df02f1896762e1027489cab94b968a9761297f3f7a1  apps/FluxApp-1.2.0-release.aab
+678b071204df796191a3e24639429df2d547dfba6379feab76f746d4fe7582db  flux-backend-1.2.0.zip

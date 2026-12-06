@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Fixture Nightlife Feed</title>
+    <link>https://example.test/</link>
+    <description>Fixture NYC nightlife listings</description>
+    <item>
+      <title>Go-go dancers wanted at Neon Room in Williamsburg, Brooklyn this Friday 10pm $250/night</title>
+      <link>https://example.test/posts/gogo-neon-room</link>
+      <guid isPermaLink="false">fixture-guid-001</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>Fixture Editor</dc:creator>
+      <description><![CDATA[Go-go dancers wanted at Neon Room in Williamsburg, Brooklyn this Friday 10pm $250/night. DM @neonroom]]></description>
+      <content:encoded><![CDATA[<p>Full post body about the gig.</p>]]></content:encoded>
+      <category>Nightlife</category>
+    </item>
+    <item>
+      <title>Botanical garden announces spring tulip exhibition dates</title>
+      <link>https://example.test/posts/tulips</link>
+      <guid isPermaLink="false">fixture-guid-002</guid>
+      <pubDate>Thu, 03 Dec 2026 09:30:00 +0000</pubDate>
+      <description>A quiet daytime exhibition of tulips and other spring flowers.</description>
+    </item>
+  </channel>
+</rss>

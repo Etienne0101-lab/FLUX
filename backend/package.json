@@ -1,0 +1,22 @@
+{
+  "name": "flux-backend",
+  "version": "1.0.0",
+  "description": "FLUX backend + ingestion",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "eval:golden": "node scripts/eval_golden.js",
+    "seed": "node scripts/seed.js",
+    "data:refresh": "node scripts/refresh_data.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

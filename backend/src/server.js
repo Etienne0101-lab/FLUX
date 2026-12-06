@@ -1,0 +1,1 @@
+const http=require('http');const app=require('./app');const {attachGateway}=require('./ws/gateway');const {seed}=require('./seed');if(process.env.SEED!=='0')seed();const server=http.createServer(app);const gw=attachGateway(server);app.locals.broadcast=gw.broadcast;const PORT=process.env.PORT||4000;server.listen(PORT,()=>console.log('FLUX backend on '+PORT));

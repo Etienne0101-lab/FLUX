@@ -1,0 +1,154 @@
+{
+  "ran_at": "2026-12-06T16:31:53.816Z",
+  "feeds_polled": 13,
+  "items_fetched": 194,
+  "items_new": 194,
+  "signals_published": 0,
+  "signals_to_review": 0,
+  "items_discarded": 194,
+  "duplicates": 0,
+  "errors": [],
+  "per_feed": [
+    {
+      "feed": "BrooklynVegan",
+      "items": 15,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 15,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "stupidDOPE",
+      "items": 20,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 20,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Gothamist",
+      "items": 40,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 40,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Eater NY",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Secret NYC",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Brooklyn Magazine",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Bushwick Daily",
+      "items": 36,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 36,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Greenpointers",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "amNewYork",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "The Village Voice",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "EDM Maniac",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "Dancing Astronaut",
+      "items": 10,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 10,
+      "duplicates": 0,
+      "status": "ok"
+    },
+    {
+      "feed": "NY Nightlife",
+      "items": 3,
+      "new_signals": 0,
+      "published": 0,
+      "to_review": 0,
+      "discarded": 3,
+      "duplicates": 0,
+      "status": "ok"
+    }
+  ],
+  "example_signals": [],
+  "pipeline_stages": {
+    "fetched": 194,
+    "new_after_seen_dedupe": 194,
+    "duplicates_in_pipeline": 0,
+    "published": 0,
+    "to_review": 0,
+    "discarded": 194
+  },
+  "note": "ZERO dancer-relevant items in this run: every fetched item was classified non-gig / below threshold and discarded by the existing classifier. That is correct behaviour for general NYC event/news feeds — the items flowed through extraction -> entity resolution -> classification and were discarded there, not lost.",
+  "zero_relevant_items": true
+}

@@ -1,0 +1,1050 @@
+{
+ "_meta": {
+  "built": "2026-12-06",
+  "source": "SLA universe (data/universe.csv.gz) scored in-data only; see data/research/universe_candidates_raw.json for the full scored pool",
+  "full_pool_total": 14125,
+  "scoring": "license class (Cabaret/Night Club +50, Club +25), name keywords +20 each, top-decile zip density +10, Hotel +5, Restaurant +2 — see universe_candidates_raw.json for keyword list",
+  "note": "A candidate is NOT a venue. Promotion into venues.json requires a fetched source evidencing go-go/burlesque/cabaret/dance-night programming. Focused shortlist below = Cabaret/Night Club license or gentlemen/strip/burlesque/cabaret name keywords, verification attempted 2026-12-06."
+ },
+ "focused_shortlist": [
+  {
+   "name": "BROOKLYN PARAMOUNT THEATER",
+   "address": "385 FLATBUSH AVE EXT",
+   "borough": "Brooklyn",
+   "zip": "11201",
+   "license_type": "Cabaret",
+   "score": 80,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "name keyword: \"theater\"",
+    "nightlife-dense zip 11201 (313 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Concert theatre, not nightlife: reopened 2024 as a Live Nation music/concert venue at 385 Flatbush Ave Ext; no go-go/bur"
+  },
+  {
+   "name": "PALACE THEATRE",
+   "address": "1564 Broadway",
+   "borough": "Manhattan",
+   "zip": "10036",
+   "license_type": "Cabaret",
+   "score": 80,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "name keyword: \"theatre\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Broadway musical theatre at 1564 Broadway (seated legitimate theatre, e.g. The Lost Boys musical); theatre, not nightlif"
+  },
+  {
+   "name": "Rockaway Ocean Club",
+   "address": "157 Rockaway Beach Blvd, East",
+   "borough": "Queens",
+   "zip": "11694",
+   "license_type": "Cabaret",
+   "score": 70,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "name keyword: \"club\""
+   ],
+   "verification_outcome": "rejected: Beach club / restored Jacob Riis Bathhouse at 157 Rockaway Beach Blvd — pool, restaurants, hotel and daytime community e"
+  },
+  {
+   "name": "Brooklyn Roots Collective Inc",
+   "address": "255 Randolph St",
+   "borough": "Brooklyn",
+   "zip": "11237",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 11237 (308 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "Cedric's at The Shed",
+   "address": "545 W 30TH ST",
+   "borough": "Manhattan",
+   "zip": "10001",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10001 (540 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Lobby cocktail bar/cafe of The Shed performing-arts centre at 545 W 30th St (drinks and snacks between concerts/exhibiti"
+  },
+  {
+   "name": "Dramma, Tacos La Broadway, Palma Verde",
+   "address": "1604 BROADWAY",
+   "borough": "Manhattan",
+   "zip": "10019",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "EDISON BALLROOM LLC",
+   "address": "228 W 47TH ST",
+   "borough": "Manhattan",
+   "zip": "10036",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Private-events ballroom (weddings, galas, conferences) at 228 W 47th St; no public dancer/dance-night programming found"
+  },
+  {
+   "name": "EL PATRON NIGHT CLUB CABARET RESTAURANT INC",
+   "address": "1465 JEROME AVE",
+   "borough": "Bronx",
+   "zip": "10452",
+   "license_type": "Food & Beverage Business",
+   "score": 60,
+   "reasons": [
+    "name keyword: \"cabaret\"",
+    "name keyword: \"club\"",
+    "name keyword: \"night club\""
+   ],
+   "verification_outcome": "rejected: Duplicate of an existing DB venue: same address 1465 Jerome Ave, Bronx, already in venues.json as Club Patron (id club-p"
+  },
+  {
+   "name": "HEADQUARTERS",
+   "address": "552 W 38TH STREET",
+   "borough": "Manhattan",
+   "zip": "10018",
+   "license_type": "Night Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"night club\"",
+    "nightlife-dense zip 10018 (324 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "LE POISSON ROUGE GROUP NYC, LLC",
+   "address": "158 BLEECKER ST",
+   "borough": "Manhattan",
+   "zip": "10012",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10012 (363 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "Palladium Times Square",
+   "address": "1515 Broadway",
+   "borough": "Manhattan",
+   "zip": "10036",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Concert theatre / live-events venue at 1515 Broadway; seated/standing concerts and corporate events, no dancer programmi"
+  },
+  {
+   "name": "SAPPHIRE",
+   "address": "333 E 60TH ST",
+   "borough": "Manhattan",
+   "zip": "10022",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "SPECTRUM CATERING AND CONCESSIONS",
+   "address": "431 W 16TH ST - 2ND FLOOR",
+   "borough": "Manhattan",
+   "zip": "10011",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10011 (395 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: catering operator; 431 W 16th is the already-listed Highline Ballroom address"
+  },
+  {
+   "name": "SPECTRUM CATERING AND CONCESSIONS",
+   "address": "119 125 E 11TH ST",
+   "borough": "Manhattan",
+   "zip": "10003",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10003 (505 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: catering operator; 431 W 16th is the already-listed Highline Ballroom address"
+  },
+  {
+   "name": "THE BAR",
+   "address": "383 W 33RD ST",
+   "borough": "Manhattan",
+   "zip": "10001",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10001 (540 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "The Matriarch",
+   "address": "512 W 42nd St",
+   "borough": "Manhattan",
+   "zip": "10036",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Primarily a private-event venue at 512 W 42nd St; its own site markets promoter rentals and private parties — DJ-night c"
+  },
+  {
+   "name": "74 WYTHE AVE TENANT LLC",
+   "address": "74 WYTHE AVE",
+   "borough": "Brooklyn",
+   "zip": "11249",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "promoted (as Superior Ingredients, 74 Wythe)"
+  },
+  {
+   "name": "BILLY'S AT THE STADIUM",
+   "address": "58 E 161ST ST",
+   "borough": "Bronx",
+   "zip": "10451",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Sports bar/restaurant opposite Yankee Stadium at 58 E 161st St, Bronx; no dancer programming found"
+  },
+  {
+   "name": "BROOKLYN BOWL LLC",
+   "address": "61 77 WYTHE AVE",
+   "borough": "Brooklyn",
+   "zip": "11249",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Concert venue / bowling alley at 61 Wythe Ave; burlesque-festival evidence found was from 2014 only and current programm"
+  },
+  {
+   "name": "DOUGLASTON MANOR",
+   "address": "63 20 COMMONWEALTH BLVD AKA MA",
+   "borough": "Queens",
+   "zip": "11363",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Wedding/catering mansion at 63-20 Commonwealth Blvd, Queens; private banquets only, no nightlife dancer programming"
+  },
+  {
+   "name": "KISS ENTERTAINMENT",
+   "address": "130-35 91ST AVE",
+   "borough": "Queens",
+   "zip": "11418",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "promoted (as Kiss Lounge)"
+  },
+  {
+   "name": "KNOCKDOWN CENTER",
+   "address": "52-19 FLUSHING AVE",
+   "borough": "Queens",
+   "zip": "11378",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "MELROSE BALLROOM",
+   "address": "3608 33RD ST",
+   "borough": "Queens",
+   "zip": "11106",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "NG Events LLC",
+   "address": "Brooklyn Navy Yard, Assembly RD",
+   "borough": "Brooklyn",
+   "zip": "11205",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "NYS EVENT SPACE",
+   "address": "91-12 144TH PL",
+   "borough": "Queens",
+   "zip": "11432",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "PERFORMING ARTS CENTER AT THE WORLD TRADE CENTER",
+   "address": "251 FULTON STREET",
+   "borough": "Manhattan",
+   "zip": "10007",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: PAC NYC / Perelman Performing Arts Center, a seated theatre complex at 251 Fulton St; theatre not nightlife"
+  },
+  {
+   "name": "PIG BEACH",
+   "address": "35-33 36TH ST",
+   "borough": "Queens",
+   "zip": "11106",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Barbecue restaurant/beer hall at 35-33 36th St, Astoria; owner quoted in press that the eatery is not a nightclub; no da"
+  },
+  {
+   "name": "SILVANA",
+   "address": "300 W 116TH ST",
+   "borough": "Manhattan",
+   "zip": "10026",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Live-music cafe/bar at 300 W 116th St, Harlem; nightly live acts with incidental DJ dancing afterwards — no go-go/burles"
+  },
+  {
+   "name": "Skyline",
+   "address": "200 Park Ave Fl 8",
+   "borough": "Manhattan",
+   "zip": "10166",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "SPEARMINT RHINO GENTLEMEN'S CLUB",
+   "address": "622 W 47TH ST",
+   "borough": "Manhattan",
+   "zip": "10036",
+   "license_type": "Food & Beverage Business",
+   "score": 50,
+   "reasons": [
+    "name keyword: \"club\"",
+    "name keyword: \"gentlemen\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "SUBMURSIVE",
+   "address": "18 WILLIAM ST",
+   "borough": "Manhattan",
+   "zip": "10005",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "THE MONARCH",
+   "address": "23 MEADOW ST",
+   "borough": "Brooklyn",
+   "zip": "11206",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "United Palace",
+   "address": "4140 Broadway",
+   "borough": "Manhattan",
+   "zip": "10033",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Church and seated concert theatre at 4140 Broadway, Washington Heights; theatre/house of worship, not nightlife"
+  },
+  {
+   "name": "VANITY",
+   "address": "77-14 QUEENS BLVD",
+   "borough": "Queens",
+   "zip": "11373",
+   "license_type": "Night Club",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"night club\""
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "Water Street Cafe; Associate Services",
+   "address": "161 Water St",
+   "borough": "Manhattan",
+   "zip": "10038",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "not_checked"
+  },
+  {
+   "name": "WOLLMAN RINK",
+   "address": "830 5TH AVE",
+   "borough": "Manhattan",
+   "zip": "10065",
+   "license_type": "Cabaret",
+   "score": 50,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\""
+   ],
+   "verification_outcome": "rejected: Public ice-skating rink in Central Park at 830 5th Ave; rink, not a nightlife venue"
+  },
+  {
+   "name": "NYC GENTLEMEN'S CLUB",
+   "address": "26 50 BROOKLYN QUEENS EXPY",
+   "borough": "Queens",
+   "zip": "11377",
+   "license_type": "Restaurant",
+   "score": 42,
+   "reasons": [
+    "name keyword: \"club\"",
+    "name keyword: \"gentlemen\"",
+    "license_description: restaurant (on-premises baseline)"
+   ],
+   "verification_outcome": "promoted"
+  },
+  {
+   "name": "STRIP HOUSE",
+   "address": "13 E 12TH ST",
+   "borough": "Manhattan",
+   "zip": "10003",
+   "license_type": "Restaurant",
+   "score": 32,
+   "reasons": [
+    "name keyword: \"strip\"",
+    "license_description: restaurant (on-premises baseline)",
+    "nightlife-dense zip 10003 (505 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Steakhouse — 'strip' refers to strip steak; fine-dining restaurant, no dancer programming"
+  },
+  {
+   "name": "STRIP HOUSE",
+   "address": "15 WEST 44TH ST",
+   "borough": "Manhattan",
+   "zip": "10036",
+   "license_type": "Restaurant",
+   "score": 32,
+   "reasons": [
+    "name keyword: \"strip\"",
+    "license_description: restaurant (on-premises baseline)",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Steakhouse — 'strip' refers to strip steak; fine-dining restaurant, no dancer programming"
+  },
+  {
+   "name": "BLUE STRIPES",
+   "address": "28 E 13th St",
+   "borough": "Manhattan",
+   "zip": "10003",
+   "license_type": "Food & Beverage Business",
+   "score": 30,
+   "reasons": [
+    "name keyword: \"strip\"",
+    "nightlife-dense zip 10003 (505 licensed establishments in dataset, top decile)"
+   ],
+   "verification_outcome": "rejected: Cacao/chocolate cafe (now Stripes wine bar & cafe) at 28 E 13th St; cafe, no dancer programming"
+  }
+ ],
+ "top_scored_unverified": [
+  {
+   "name": "BROOKLYN PARAMOUNT THEATER",
+   "borough": "Brooklyn",
+   "license_type": "Cabaret",
+   "score": 80,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "name keyword: \"theater\"",
+    "nightlife-dense zip 11201 (313 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "PALACE THEATRE",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 80,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "name keyword: \"theatre\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "CAPRI SOCIAL CLUB",
+   "borough": "Brooklyn",
+   "license_type": "Club",
+   "score": 75,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "name keyword: \"social\"",
+    "nightlife-dense zip 11222 (286 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Rockaway Ocean Club",
+   "borough": "Queens",
+   "license_type": "Cabaret",
+   "score": 70,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "name keyword: \"club\""
+   ]
+  },
+  {
+   "name": "LA COMPAGNIE WINE BAR/EXPERIMENTAL COCKTAIL CLUB",
+   "borough": "Manhattan",
+   "license_type": "Restaurant",
+   "score": 62,
+   "reasons": [
+    "name keyword: \"club\"",
+    "name keyword: \"wine bar\"",
+    "name keyword: \"cocktail\"",
+    "license_description: restaurant (on-premises baseline)"
+   ]
+  },
+  {
+   "name": "Banana Republic",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10012 (363 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Boots & Beer LLC",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10012 (363 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "BREITLING U.S.A. INC.",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Breitling U.S.A., Inc",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10014 (423 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Brooklyn Roots Collective Inc",
+   "borough": "Brooklyn",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 11237 (308 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Cedric's at The Shed",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10001 (540 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Dramma, Tacos La Broadway, Palma Verde",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "EDISON BALLROOM LLC",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "EL PATRON NIGHT CLUB CABARET RESTAURANT INC",
+   "borough": "Bronx",
+   "license_type": "Food & Beverage Business",
+   "score": 60,
+   "reasons": [
+    "name keyword: \"cabaret\"",
+    "name keyword: \"club\"",
+    "name keyword: \"night club\""
+   ]
+  },
+  {
+   "name": "Elsewhere",
+   "borough": "Brooklyn",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 11237 (308 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "FP JOURNE",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10013 (367 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "HEADQUARTERS",
+   "borough": "Manhattan",
+   "license_type": "Night Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"night club\"",
+    "nightlife-dense zip 10018 (324 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "LE POISSON ROUGE GROUP NYC, LLC",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10012 (363 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "MUSICA",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "NEBULA",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Palladium Times Square",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "SAPPHIRE",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "SPECTRUM CATERING AND CONCESSIONS",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10011 (395 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "SPECTRUM CATERING AND CONCESSIONS",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10003 (505 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "THE BAR",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10001 (540 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "The Matriarch",
+   "borough": "Manhattan",
+   "license_type": "Cabaret",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"cabaret\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "THUMA",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10012 (363 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "WATCHES OF SWITZERLAND",
+   "borough": "Manhattan",
+   "license_type": "Bottle Club",
+   "score": 60,
+   "reasons": [
+    "license_description suggests dance/nightclub: \"bottle club\"",
+    "nightlife-dense zip 10012 (363 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "1700 BROADWAY CLUB",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "220 CPS TOWER CLUB CORP & JG-CPS LLC",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "56TH STREET DINING CLUB INC",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "BANATUL FOLKLORE AND SOCCER CLUB INC",
+   "borough": "Queens",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 11385 (324 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "CENTRAL PARK CLUB INC",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "CITIZEN CLUB INC",
+   "borough": "Brooklyn",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 11222 (286 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "CLUB METROPOLITAN INC",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Crane Club",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10011 (395 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "DOUBLES INTERNATIONAL CLUB ENTERPRISES INC",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Fly Fish Club",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10002 (472 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "HARMONIE CLUB",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "HARVARD CLUB OF NEW YORK CITY",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "METROPOLITAN CLUB INC,THE",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "MONTAUK CLUB",
+   "borough": "Brooklyn",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 11215 (298 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Moss Members Club",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "NEW YORK ATHLETIC CLUB",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "NEW YORK YACHT CLUB,THE",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10036 (506 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "NOVA SOCCER CLUB INC",
+   "borough": "Queens",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 11385 (324 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "NY Ukranian Sports Club",
+   "borough": "Brooklyn",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 11222 (286 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "Park View Lounge",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"lounge\"",
+    "nightlife-dense zip 10019 (557 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "RACQUET & TENNIS CLUB",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  },
+  {
+   "name": "RIVER CLUB OF NEW YORK INC,THE",
+   "borough": "Manhattan",
+   "license_type": "Club",
+   "score": 55,
+   "reasons": [
+    "license_description contains \"club\"",
+    "name keyword: \"club\"",
+    "nightlife-dense zip 10022 (338 licensed establishments in dataset, top decile)"
+   ]
+  }
+ ]
+}

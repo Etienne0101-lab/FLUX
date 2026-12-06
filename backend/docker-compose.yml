@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgis/postgis:15-3.4
+    environment: {POSTGRES_USER: flux, POSTGRES_PASSWORD: flux, POSTGRES_DB: flux}
+    ports: ["5432:5432"]
+    volumes: ["./src/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro"]
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  backend:
+    build: .
+    environment: {PORT: 4000, DATABASE_URL: "postgres://flux:flux@postgres:5432/flux", REDIS_URL: "redis://redis:6379", ESCROW_MODE: sandbox}
+    ports: ["4000:4000"]
+    depends_on: [postgres, redis]

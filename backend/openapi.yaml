@@ -1,0 +1,39 @@
+
+openapi: 3.0.3
+info: {title: FLUX API, version: 1.0.0, description: "Sandbox escrow; Signals labelled Unverified"}
+servers: [{url: http://localhost:4000}]
+paths:
+  /health: {get: {summary: health, responses: {'200': {description: ok}}}}
+  /auth/otp/request: {post: {summary: request mock OTP, responses: {'200': {description: ok}}}}
+  /auth/otp/verify: {post: {summary: verify OTP -> JWT, responses: {'200': {description: token}}}}
+  /users/{id}: {get: {summary: get user/FPR profile, parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: user}}}}
+  /users/{id}/profile: {put: {summary: update profile, security: [{bearer: []}], parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: user}}}}
+  /venues: {get: {summary: 'list venues (v1.1.0: real researched venue DB; filters ?borough=&category=&status=&q=)', responses: {'200': {description: venues}}}, post: {summary: create venue (venue/admin), security: [{bearer: []}], responses: {'201': {description: venue}}}}
+  /venues/categories: {get: {summary: 'venue counts by category and borough', responses: {'200': {description: counts}}}}
+  /gigs: {get: {summary: list gigs, responses: {'200': {description: gigs}}}, post: {summary: create gig + fanout, security: [{bearer: []}], responses: {'201': {description: gig+fanout}}}}
+  /gigs/{id}/fanout: {post: {summary: recompute fanout / auto-expand, parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: fanout}}}}
+  /bookings: {post: {summary: create booking + sandbox escrow, security: [{bearer: []}], responses: {'201': {description: booking}}}}
+  /bookings/{id}/checkin: {post: {summary: check in, security: [{bearer: []}], parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: booking}}}}
+  /bookings/{id}/checkout: {post: {summary: check out (auto-release at +2h), security: [{bearer: []}], parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: booking}}}}
+  /bookings/{id}/no-show: {post: {summary: mark no-show (FPR impact), security: [{bearer: []}], parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: booking}}}}
+  /bookings/{id}/cancel: {post: {summary: cancel (venue <24h fee 20%), security: [{bearer: []}], parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: booking+fee}}}}
+  /escrow/webhook: {post: {summary: idempotent escrow webhook, responses: {'200': {description: processed/duplicate}}}}
+  /escrow/{id}/{action}: {post: {summary: "fund|release|dispute|refund", parameters: [{name: id, in: path, required: true, schema: {type: string}}, {name: action, in: path, required: true, schema: {type: string}}], responses: {'200': {description: escrow}}}}
+  /escrow/auto-release: {post: {summary: release escrows due (checkout+2h), responses: {'200': {description: released ids}}}}
+  /reviews: {get: {summary: list reviews, responses: {'200': {description: reviews}}}, post: {summary: create review, security: [{bearer: []}], responses: {'201': {description: review}}}}
+  /incidents: {post: {summary: report incident, security: [{bearer: []}], responses: {'201': {description: incident}}}}
+  /community/posts: {get: {summary: list posts, responses: {'200': {description: posts}}}, post: {summary: create post, security: [{bearer: []}], responses: {'201': {description: post}}}}
+  /sources: {get: {summary: list sources, responses: {'200': {description: sources}}}, post: {summary: register source T1-T5, security: [{bearer: []}], responses: {'201': {description: source}}}}
+  /sources/{id}/fetch: {post: {summary: fetch via tier adapter (robots-checked for T3), parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: results}}}}
+  /signals: {get: {summary: list signals, responses: {'200': {description: signals}}}}
+  /signals/ingest: {post: {summary: ingest raw post -> extract/classify/dedupe, responses: {'201': {description: signal}}}}
+  /signals/upload: {post: {summary: T4 screenshot upload via OCR interface, responses: {'201': {description: signal}}}}
+  /signals/{id}/takedown: {post: {summary: request takedown (72h SLA), parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: signal}}}}
+  /signals/{id}/claim: {post: {summary: venue claims signal, parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: signal}}}}
+  /signals/{id}/convert: {post: {summary: convert signal to gig, parameters: [{name: id, in: path, required: true, schema: {type: string}}], responses: {'200': {description: signal}}}}
+  /signals/sweep-expiry: {post: {summary: expire signals past lifecycle, responses: {'200': {description: expired}}}}
+  /analytics/events: {get: {summary: event types + recorded events, responses: {'200': {description: events}}}}
+  /audit: {get: {summary: audit log, responses: {'200': {description: audit}}}}
+  /federation/euroacts/import: {post: {summary: import EuroActs JSON profiles, responses: {'200': {description: imported}}}}
+  /federation/poleposition/import: {post: {summary: import Pole Position CSV profiles, responses: {'200': {description: imported}}}}
+components: {securitySchemes: {bearer: {type: http, scheme: bearer, bearerFormat: JWT}}}

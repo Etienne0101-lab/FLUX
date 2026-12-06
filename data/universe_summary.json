@@ -1,0 +1,120 @@
+{
+  "dataset_id": "9s3h-dpkz",
+  "dataset_title": "Current Liquor Authority Active Licenses",
+  "retrieved_at": "2026-12-06T17:06:39.097Z",
+  "rows_fetched": 24684,
+  "establishments_after_dedupe": 22835,
+  "license_records_collapsed": 1849,
+  "by_borough": {
+    "Bronx": 2194,
+    "Brooklyn": 6147,
+    "Manhattan": 8764,
+    "Queens": 4939,
+    "Staten Island": 791
+  },
+  "by_license_type_top": [
+    {
+      "license_type": "Restaurant",
+      "count": 8113
+    },
+    {
+      "license_type": "Grocery Store",
+      "count": 6408
+    },
+    {
+      "license_type": "Food & Beverage Business",
+      "count": 3044
+    },
+    {
+      "license_type": "Liquor Store",
+      "count": 1468
+    },
+    {
+      "license_type": "Additional Bar",
+      "count": 932
+    },
+    {
+      "license_type": "Temporary retail",
+      "count": 839
+    },
+    {
+      "license_type": "Hotel",
+      "count": 339
+    },
+    {
+      "license_type": "Catering Establishment",
+      "count": 332
+    },
+    {
+      "license_type": "Drug Store",
+      "count": 312
+    },
+    {
+      "license_type": "Club",
+      "count": 192
+    },
+    {
+      "license_type": "Vessel",
+      "count": 115
+    },
+    {
+      "license_type": "Wholesale Wine",
+      "count": 111
+    },
+    {
+      "license_type": "Wholesale Liquor",
+      "count": 100
+    },
+    {
+      "license_type": "Wholesale Beer (Retail)",
+      "count": 64
+    },
+    {
+      "license_type": "Additional bar- legitimate theater",
+      "count": 56
+    },
+    {
+      "license_type": "Legitimate theatre",
+      "count": 55
+    },
+    {
+      "license_type": "Wholesale Beer",
+      "count": 53
+    },
+    {
+      "license_type": "Importer",
+      "count": 51
+    },
+    {
+      "license_type": "Additional bar- ball park, race track, etc",
+      "count": 49
+    },
+    {
+      "license_type": "Cabaret",
+      "count": 35
+    }
+  ],
+  "schema": [
+    "name",
+    "legal_name",
+    "dba",
+    "address",
+    "additional_address",
+    "city",
+    "borough",
+    "county",
+    "zip",
+    "status",
+    "license_types",
+    "license_descriptions",
+    "license_count",
+    "expiration_date",
+    "license_type"
+  ],
+  "universe_file": "universe.csv.gz",
+  "universe_csv_bytes_uncompressed": 3927074,
+  "universe_bytes_gzipped": 715931,
+  "universe_json_bytes_if_written": 10786232,
+  "sha256_gzipped": "6068d939f4772cbabae5ad1c5e3dc0fea1cf5803ab45e9da51b21bf8306e8331",
+  "sha256_csv_uncompressed": "0db30502b339eb4e4f2a66d081d4f9ab1cf18df3fb89bcc9f952a671cb77fd9a"
+}

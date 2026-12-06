@@ -1,0 +1,604 @@
+[
+ {
+  "venue_id": "club-patron",
+  "universe_name": "EL PATRON NIGHT CLUB CABARET RESTAURANT INC",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2028-03-31"
+ },
+ {
+  "venue_id": "3-dollar-bill",
+  "universe_name": "3 DOLLAR BILL",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "animal-nyc",
+  "universe_name": "Animal",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "bossa-nova-civic-club",
+  "universe_name": "BOSSA NOVA",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2028-10-31"
+ },
+ {
+  "venue_id": "branded-saloon",
+  "universe_name": "BRANDED CATTLE SALOON INC",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2028-03-31"
+ },
+ {
+  "venue_id": "company-xiv",
+  "universe_name": "AMDM PRODUCTIONS LLC",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-09-30"
+ },
+ {
+  "venue_id": "coney-island-usa",
+  "universe_name": "FREAK BAR",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-10-31"
+ },
+ {
+  "venue_id": "elsewhere",
+  "universe_name": "Elsewhere",
+  "license_type": "Cabaret",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "freddys-bar",
+  "universe_name": "FREDDY S NEXT BAR LLC",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2026-12-31"
+ },
+ {
+  "venue_id": "good-room",
+  "universe_name": "GOOD ROOM",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "grace-and-rubys",
+  "universe_name": "Talk About",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-06-30"
+ },
+ {
+  "venue_id": "house-of-yes",
+  "universe_name": "HOUSE OF YES",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "littlefield",
+  "universe_name": "LITTLEFIELD",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "lucky-13-saloon",
+  "universe_name": "LUCKY 13 SALOON",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "metropolitan-bar",
+  "universe_name": "Metropolitan",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-05-31"
+ },
+ {
+  "venue_id": "our-wicked-lady",
+  "universe_name": "Serious Face Ventures LLC",
+  "license_type": "Temporary retail",
+  "sla_status": "Active",
+  "sla_expiry": "2027-01-27"
+ },
+ {
+  "venue_id": "superior-ingredients-74-wythe",
+  "universe_name": "74 WYTHE AVE TENANT LLC",
+  "license_type": "Cabaret",
+  "sla_status": "Active",
+  "sla_expiry": "2027-02-28"
+ },
+ {
+  "venue_id": "the-bell-house",
+  "universe_name": "The Bell House",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "the-broadway-brooklyn",
+  "universe_name": "THE BROADWAY",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "the-brooklyn-monarch",
+  "universe_name": "FRONT BAR - FULL LIQUOR",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2028-09-30"
+ },
+ {
+  "venue_id": "the-way-station",
+  "universe_name": "FARM FRESH DELI 2 INC.",
+  "license_type": "Temporary retail",
+  "sla_status": "Active",
+  "sla_expiry": "2027-06-01"
+ },
+ {
+  "venue_id": "union-hall",
+  "universe_name": "UNION HALL",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "le-poisson-rouge",
+  "universe_name": "CVS/PHARMACY #2058",
+  "license_type": "Drug Store",
+  "sla_status": "Active",
+  "sla_expiry": "2027-06-30"
+ },
+ {
+  "venue_id": "54-below",
+  "universe_name": "54 BELOW",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "bathtub-gin",
+  "universe_name": "BATHTUB GIN",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "boxers-hk",
+  "universe_name": "BOXERS HK",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "boxers-chelsea",
+  "universe_name": "BASTA PASTA RESTAURANT",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2027-10-31"
+ },
+ {
+  "venue_id": "club-cumming",
+  "universe_name": "CLUB CUMMING",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "dejavu-nyc",
+  "universe_name": "Dejavu Restaurant",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2027-07-31"
+ },
+ {
+  "venue_id": "dont-tell-mama",
+  "universe_name": "DONT TELL MAMA",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "eagle-nyc",
+  "universe_name": "WINEBOOK",
+  "license_type": "Liquor Store",
+  "sla_status": "Active",
+  "sla_expiry": "2027-10-31"
+ },
+ {
+  "venue_id": "ethyls",
+  "universe_name": "ETHYL'S",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "flaming-saddles",
+  "universe_name": "FLAMING SADDLES SALOON",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-09-30"
+ },
+ {
+  "venue_id": "hardware-bar",
+  "universe_name": "HARDWARE BAR",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "harlem-nights",
+  "universe_name": "HARLEM NIGHTS",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "headquarters-gentlemens-club",
+  "universe_name": "ADDL BAR 2ND FLOOR",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-11-30"
+ },
+ {
+  "venue_id": "highline-ballroom",
+  "universe_name": "Big Apple Market",
+  "license_type": "Grocery Store",
+  "sla_status": "Active",
+  "sla_expiry": "2028-11-30"
+ },
+ {
+  "venue_id": "hoops-cabaret",
+  "universe_name": "HOOPS CABARET AND SPORTS BAR",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2028-08-31"
+ },
+ {
+  "venue_id": "hotel-chantelle",
+  "universe_name": "HOTEL CHANTELLE",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "industry-bar",
+  "universe_name": "BECCO",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2027-08-31"
+ },
+ {
+  "venue_id": "mehanata",
+  "universe_name": "MEHANATA BULGARIAN BAR",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "musica-club-nyc",
+  "universe_name": "CIPRIANI 637 LLC",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-12-31"
+ },
+ {
+  "venue_id": "nebula-nyc",
+  "universe_name": "NEBULA",
+  "license_type": "Cabaret",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "nurse-bettie",
+  "universe_name": "NURSE BETTIE",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "parkside-lounge",
+  "universe_name": "PARKSIDE LOUNGE",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "posh-hells-kitchen",
+  "universe_name": "FLEX",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-04-30"
+ },
+ {
+  "venue_id": "provocateur",
+  "universe_name": "ADD BAR - ROOF DBA GANSEVOORT HOTEL",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2028-02-29"
+ },
+ {
+  "venue_id": "ricks-cabaret",
+  "universe_name": "ADDL BAR 2ND FLOOR",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-08-31"
+ },
+ {
+  "venue_id": "sobs",
+  "universe_name": "S.O.B.'S",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "sapphire-60",
+  "universe_name": "SAPPHIRE",
+  "license_type": "Cabaret",
+  "sla_status": "Active",
+  "sla_expiry": "2028-11-30"
+ },
+ {
+  "venue_id": "somewhere-nowhere",
+  "universe_name": "37TH FLOOR - BEER WINE CIDER LIQUOR",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-12-31"
+ },
+ {
+  "venue_id": "spearmint-rhino-nyc",
+  "universe_name": "SPEARMINT RHINO GENTLEMEN'S CLUB",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-09-30"
+ },
+ {
+  "venue_id": "the-box-nyc",
+  "universe_name": "THE BOX",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "the-duplex",
+  "universe_name": "THE DUPLEX",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "the-green-room-42",
+  "universe_name": "NYC LLC DBA: YOTEL NY STUDIO & GREEN FIG",
+  "license_type": "Hotel",
+  "sla_status": "Active",
+  "sla_expiry": "2028-01-31"
+ },
+ {
+  "venue_id": "laurie-beechman-theatre",
+  "universe_name": "THE WESTSIDE THEATRE",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-02-28"
+ },
+ {
+  "venue_id": "mckittrick-hotel",
+  "universe_name": "WST27 LLC and Oberon Twenty-Seven LLC",
+  "license_type": "Temporary retail",
+  "sla_status": "Active",
+  "sla_expiry": "2027-03-02"
+ },
+ {
+  "venue_id": "the-monster",
+  "universe_name": "ADDL BAR BASEMENT",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2028-02-29"
+ },
+ {
+  "venue_id": "red-room-kgb",
+  "universe_name": "K G B BAR",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-03-31"
+ },
+ {
+  "venue_id": "the-ritz-bar-and-lounge",
+  "universe_name": "EMH 2024 Inc",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-07-31"
+ },
+ {
+  "venue_id": "the-slipper-room",
+  "universe_name": "THE SLIPPER ROOM",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "under-st-marks",
+  "universe_name": "HORSE TRADE",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-04-30"
+ },
+ {
+  "venue_id": "vivid-cabaret",
+  "universe_name": "VIVID CABARET",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "albatross-bar",
+  "universe_name": "ALBATROSS BAR",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "basement-ny",
+  "universe_name": "(BASEMENT)",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "club-evolution",
+  "universe_name": "CLUB EVOLUTION",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-06-30"
+ },
+ {
+  "venue_id": "code-astoria",
+  "universe_name": "CENTRAL HOSPITALITY INC",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": "2027-08-31"
+ },
+ {
+  "venue_id": "culture-lab-lic",
+  "universe_name": "CULTURE LAB LIC",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2028-08-31"
+ },
+ {
+  "venue_id": "friends-tavern",
+  "universe_name": "FRIEND'S TAVERN",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "hombres-lounge",
+  "universe_name": "HOMBRES LOUNGE",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "icon-astoria",
+  "universe_name": "CLASSIC WINES, INC.",
+  "license_type": "Wholesale Wine",
+  "sla_status": "Active",
+  "sla_expiry": "2029-11-30"
+ },
+ {
+  "venue_id": "knockdown-center",
+  "universe_name": "KNOCKDOWN CENTER",
+  "license_type": "Cabaret",
+  "sla_status": "Active",
+  "sla_expiry": "2028-04-30"
+ },
+ {
+  "venue_id": "kween-astoria",
+  "universe_name": "KWEEN",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "mansions",
+  "universe_name": "MANSIONS",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2028-03-31"
+ },
+ {
+  "venue_id": "melrose-ballroom",
+  "universe_name": "MELROSE BALLROOM",
+  "license_type": "Cabaret",
+  "sla_status": "Active",
+  "sla_expiry": "2027-10-31"
+ },
+ {
+  "venue_id": "nyc-gentlemens-club",
+  "universe_name": "NYC GENTLEMEN'S CLUB",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2027-02-28"
+ },
+ {
+  "venue_id": "nowadays",
+  "universe_name": "NOWADAYS",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "qed-astoria",
+  "universe_name": "QED Astoria",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-07-31"
+ },
+ {
+  "venue_id": "ritmos-60",
+  "universe_name": "Boathouse Rooftop",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2028-02-29"
+ },
+ {
+  "venue_id": "sanger-hall",
+  "universe_name": "SANGER HALL",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2028-01-31"
+ },
+ {
+  "venue_id": "the-deep-end",
+  "universe_name": "THE DEEP END",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2026-12-31"
+ },
+ {
+  "venue_id": "vanity-queens",
+  "universe_name": "VANITY",
+  "license_type": "Night Club",
+  "sla_status": "Active",
+  "sla_expiry": "2028-06-30"
+ },
+ {
+  "venue_id": "viva-la-heights",
+  "universe_name": "FRIEND'S TAVERN",
+  "license_type": "Food & Beverage Business",
+  "sla_status": "Active",
+  "sla_expiry": "2027-09-30"
+ },
+ {
+  "venue_id": "boulevard-lounge",
+  "universe_name": "ALAMO DRAFTHOUSE CINEMA",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2026-12-31"
+ },
+ {
+  "venue_id": "tens-cabaret",
+  "universe_name": "TEN'S CABARET",
+  "license_type": "Additional Bar",
+  "sla_status": "Active",
+  "sla_expiry": ""
+ },
+ {
+  "venue_id": "z-two",
+  "universe_name": "Z - TWO",
+  "license_type": "Restaurant",
+  "sla_status": "Active",
+  "sla_expiry": "2027-06-30"
+ }
+]

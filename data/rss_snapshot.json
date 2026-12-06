@@ -1,0 +1,78 @@
+{
+ "fetched_at": "2026-12-06T16:31:53.816Z",
+ "feeds_polled": 13,
+ "items_fetched": 194,
+ "items_new": 194,
+ "signals_published": 0,
+ "signals_to_review": 0,
+ "items_discarded": 194,
+ "duplicates": 0,
+ "feeds": [
+  {
+   "name": "BrooklynVegan",
+   "items": 15,
+   "status": "ok"
+  },
+  {
+   "name": "stupidDOPE",
+   "items": 20,
+   "status": "ok"
+  },
+  {
+   "name": "Gothamist",
+   "items": 40,
+   "status": "ok"
+  },
+  {
+   "name": "Eater NY",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "Secret NYC",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "Brooklyn Magazine",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "Bushwick Daily",
+   "items": 36,
+   "status": "ok"
+  },
+  {
+   "name": "Greenpointers",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "amNewYork",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "The Village Voice",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "EDM Maniac",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "Dancing Astronaut",
+   "items": 10,
+   "status": "ok"
+  },
+  {
+   "name": "NY Nightlife",
+   "items": 3,
+   "status": "ok"
+  }
+ ],
+ "note": "ZERO dancer-relevant items in this run: every fetched item was classified non-gig / below threshold and discarded by the existing classifier. That is correct behaviour for general NYC event/news feeds — the items flowed through extraction -> entity resolution -> classification and were discarded there, not lost."
+}

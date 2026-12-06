@@ -1,0 +1,167 @@
+[
+  {
+    "id": "g01",
+    "text": "Go-go dancers wanted at Neon Room in Williamsburg, Brooklyn this Friday 10pm $250/night",
+    "is_gig": true,
+    "borough": "Brooklyn"
+  },
+  {
+    "id": "g02",
+    "text": "Now hiring gogo dancers for rooftop club in Astoria, Queens tomorrow night $60/hr",
+    "is_gig": true,
+    "borough": "Queens"
+  },
+  {
+    "id": "g03",
+    "text": "Casting go-go dancers for Saturday night at Luxe Lounge, Midtown Manhattan, $300 per shift",
+    "is_gig": true,
+    "borough": "Manhattan"
+  },
+  {
+    "id": "g04",
+    "text": "Dancers wanted for Bronx nightclub this weekend, DM us, $200/night",
+    "is_gig": true,
+    "borough": "Bronx"
+  },
+  {
+    "id": "g05",
+    "text": "Seeking dancers for Staten Island bar tonight, go-go sets, $180 per shift",
+    "is_gig": true,
+    "borough": "Staten Island"
+  },
+  {
+    "id": "g06",
+    "text": "Hiring dancers at Club Mirage in Bushwick Brooklyn tonight 11pm $275/night must be 21+",
+    "is_gig": true
+  },
+  {
+    "id": "g07",
+    "text": "Go go dancers needed Friday at Harbor Bar Long Island City Queens $50 per hour",
+    "is_gig": true
+  },
+  {
+    "id": "g08",
+    "text": "Audition: gogo dancers for Chelsea club in Manhattan tomorrow 9pm, paid gig $320/shift",
+    "is_gig": true
+  },
+  {
+    "id": "g09",
+    "text": "Dancer wanted for lounge in Harlem Manhattan this Friday, dance gig paying $230/night",
+    "is_gig": true
+  },
+  {
+    "id": "g10",
+    "text": "Now hiring dancers for nightclub in Flushing Queens Saturday $260 per shift",
+    "is_gig": true
+  },
+  {
+    "id": "g11",
+    "text": "Go-go dancers wanted tonight in Greenpoint Brooklyn at Velvet Club $240/night",
+    "is_gig": true
+  },
+  {
+    "id": "g12",
+    "text": "Casting dancers for rooftop bar in the Bronx this Saturday, $210/shift, go-go style",
+    "is_gig": true
+  },
+  {
+    "id": "g13",
+    "text": "Seeking go-go dancers, Soho Manhattan lounge, next Friday, $350/night",
+    "is_gig": true
+  },
+  {
+    "id": "g14",
+    "text": "Dancers needed at speakeasy club in Astoria Queens tonight $190 per shift",
+    "is_gig": true
+  },
+  {
+    "id": "g15",
+    "text": "Hiring gogo dancers for Lower East Side Manhattan bar tomorrow night $280/night",
+    "is_gig": true
+  },
+  {
+    "id": "g16",
+    "text": "Go-go dancer wanted for cabaret in Park Slope Brooklyn this Friday $225/shift",
+    "is_gig": true
+  },
+  {
+    "id": "g17",
+    "text": "Dance gig: dancers wanted at Fordham Bronx club Saturday $170/night",
+    "is_gig": true
+  },
+  {
+    "id": "g18",
+    "text": "Now hiring go-go dancers, St. George Staten Island venue, tonight, $200/shift",
+    "is_gig": true
+  },
+  {
+    "id": "g19",
+    "text": "Casting call gogo dancers Jamaica Queens nightclub this weekend $240/night",
+    "is_gig": true
+  },
+  {
+    "id": "g20",
+    "text": "Dancers wanted for Williamsburg Brooklyn club next Saturday, house go-go sets, $300/night",
+    "is_gig": true
+  },
+  {
+    "id": "n01",
+    "text": "Try our new go-go juice cleanse! Organic energy drink now on sale in Brooklyn",
+    "is_gig": false
+  },
+  {
+    "id": "n02",
+    "text": "Vintage Gogo Gadget toy for sale, Inspector Gadget collectible, Queens pickup",
+    "is_gig": false
+  },
+  {
+    "id": "n03",
+    "text": "Go-go boots fashion sale this Friday in Manhattan, 30% off all boots",
+    "is_gig": false
+  },
+  {
+    "id": "n04",
+    "text": "Historical tour of 1960s go-go bar culture in Manhattan, tickets $25",
+    "is_gig": false
+  },
+  {
+    "id": "n05",
+    "text": "Salsa dance lessons every Friday in Astoria Queens, beginners welcome $20/class",
+    "is_gig": false
+  },
+  {
+    "id": "n06",
+    "text": "Yoga in the park Saturday morning Brooklyn, free community class",
+    "is_gig": false
+  },
+  {
+    "id": "n07",
+    "text": "DJ night at Club Mirage Brooklyn this Friday, house music all night, $20 cover",
+    "is_gig": false
+  },
+  {
+    "id": "n08",
+    "text": "Now hiring bartenders and servers for Manhattan lounge, apply within",
+    "is_gig": false
+  },
+  {
+    "id": "n09",
+    "text": "Go-go dancer costume for sale, Halloween costume size M, Bronx",
+    "is_gig": false
+  },
+  {
+    "id": "n10",
+    "text": "Ballet dancers wanted for theatre production in Manhattan, classical training required",
+    "is_gig": false
+  },
+  {
+    "id": "n11",
+    "text": "Live jazz band tonight at Queens bar, no cover, great cocktails",
+    "is_gig": false
+  },
+  {
+    "id": "n12",
+    "text": "Gogo gadget phone case and gadget accessories sale online",
+    "is_gig": false
+  }
+]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fixture Atom Venue Feed</title>
+  <link rel="alternate" href="https://venue.example.test/"/>
+  <updated>2026-12-04T15:00:00Z</updated>
+  <entry>
+    <title>Weekend concert lineup announced for the big hall</title>
+    <link rel="alternate" href="https://venue.example.test/entries/concert"/>
+    <id>tag:venue.example.test,2026:concert-1</id>
+    <published>2026-12-04T14:00:00Z</published>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <author><name>Venue Desk</name></author>
+    <summary>Three bands play the big hall on Saturday evening.</summary>
+  </entry>
+</feed>
