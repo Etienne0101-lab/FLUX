@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FLUX — NYC go-go gig marketplace (web demo)</title>
-<meta name="description" content="FLUX v1.2.0 web demo: a mobile-first gig marketplace for independent go-go dancers in New York City. 108-venue directory, demo gigs, Unverified Signals, sandbox escrow.">
+<meta name="description" content="FLUX web demo 1.3.0: interactive 3D venue viewer for 108 NYC venues, demo gigs, Unverified Signals, sandbox escrow, safety check-ins.">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <style>
 :root{--bg:#0b0b12;--surface:#17171f;--surface2:#26262f;--text:#f5f5f7;--muted:#c8c8d0;--pink:#e91e63;--pinklight:#f48fb1;--amber:#ffcc80;--green:#7ee2a8;--border:#33333f}
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5}
@@ -29,18 +30,25 @@ main{max-width:980px;margin:0 auto;padding:0 18px 60px}
 .pill.unverified{background:#3a2a12;color:var(--amber);border-color:#6b4d1a}
 .pill.active{color:var(--green)} .pill.closed{color:#ff9a9a}
 .controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.controls input,.controls select{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:9px 11px;font-size:15px}
+.controls input,.controls select,.controls textarea{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:9px 11px;font-size:15px}
 .controls input{flex:1;min-width:200px}
 details{margin-top:8px} summary{cursor:pointer;color:var(--pinklight)}
 footer{color:var(--muted);font-size:13px;border-top:1px solid var(--border);padding-top:16px;margin-top:28px}
-button.apply{background:var(--pink);color:#000;border:0;border-radius:8px;padding:9px 14px;font-weight:700;cursor:pointer}
+button{cursor:pointer}
+button.apply{background:var(--pink);color:#000;border:0;border-radius:8px;padding:9px 14px;font-weight:700}
+button.ghost{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 12px}
+#viewer3d{width:100%;height:360px;background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+#venueModal{position:fixed;inset:0;background:rgba(0,0,0,.82);overflow:auto;z-index:50;padding:18px}
+#venueModal .modal-inner{max-width:980px;margin:0 auto;background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:16px}
+.facts dt{font-weight:700;margin-top:8px}.facts dd{margin:0;color:var(--muted)}
+.viewbtns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 </style>
 </head>
 <body>
 <header>
 <h1>FLUX <span>— NYC</span></h1>
-<p class="tag">Mobile-first gig marketplace for independent go-go dancers in New York City. Borough-geofenced gigs, escrow-backed booking, safety tooling, portable reputation, and external Signals. <b>Web demo v1.2.0</b> — the full app is Android (Kotlin + Jetpack Compose); this page is the GitHub Pages companion, built from the same 108-venue data.</p>
-<div class="banner"><b>Honest status — read before believing any feature claim:</b> escrow is <b>sandbox only (no real money)</b>, Signals are always labelled <b>Unverified</b>, gigs below are <b>demo data</b>, maps / push / live social integrations are <b>not live</b> in V1. Full matrix: <a href="../docs/VALIDATION.md">docs/VALIDATION.md</a>. FLUX does not certify the legality of any gig or venue.</div>
+<p class="tag">Mobile-first gig marketplace for independent go-go dancers in New York City. Borough-geofenced gigs, escrow-backed booking, safety tooling, portable reputation, and external Signals. <b>Web demo 1.3.0</b> (Android app stays v1.2.0) — interactive 3D venue viewer, working demo gigs, Signals, safety and sandbox escrow, all in this browser.</p>
+<div class="banner"><b>Honest status — read before believing any feature claim:</b> escrow is <b>sandbox only (no real money)</b>, Signals are always labelled <b>Unverified</b>, gigs below are <b>demo data</b>, maps / push / live social integrations are <b>not live</b> in V1. The 3D scenes are <b>stylised schematics generated from each venue's categories and type — not photos or floor plans of the real venue</b>. Full matrix: <a href="../docs/VALIDATION.md">docs/VALIDATION.md</a>. FLUX does not certify the legality of any gig or venue.</div>
 <div class="stats" id="stats"></div>
 </header>
 <main>
@@ -51,11 +59,11 @@ button.apply{background:var(--pink);color:#000;border:0;border-radius:8px;paddin
   <button data-role="Producer" aria-pressed="false">Event Producer</button>
   <button data-role="Admin" aria-pressed="false">Admin</button>
 </div>
-<p class="muted" id="roleNote">Dancer view: gigs matched to your boroughs, styles and availability. Apply is demo-only here — no booking is created.</p>
+<p class="muted" id="roleNote">Dancer view: apply to gigs, track applications, check in, and manage your FPR. All demo-only in this browser.</p>
 
 <nav class="tabs" role="tablist" aria-label="Sections">
   <button data-tab="now" aria-selected="true">Now — gigs</button>
-  <button data-tab="venues" aria-selected="false">Venues — 108</button>
+  <button data-tab="venues" aria-selected="false">Venues — 108 · 3D</button>
   <button data-tab="signals" aria-selected="false">Signals — RSS live run</button>
   <button data-tab="safety" aria-selected="false">Safety &amp; escrow</button>
   <button data-tab="download" aria-selected="false">Download Android</button>
@@ -63,13 +71,15 @@ button.apply{background:var(--pink);color:#000;border:0;border-radius:8px;paddin
 
 <section id="tab-now">
   <h2>Now — demo gigs</h2>
-  <p class="muted">Same four demo gigs as the backend seed (<code>backend/src/seed.js</code>): real venues, illustrative gigs. $250/night is demo pay, not a real offer.</p>
+  <p class="muted">Same four demo gigs as the backend seed (<code>backend/src/seed.js</code>): real venues, illustrative gigs. $250/night is demo pay, not a real offer. Applying, posting and escrow all work locally in this browser — nothing leaves this page.</p>
   <div id="gigs"></div>
+  <div id="myApps" class="card"></div>
+  <div id="postGig" class="card"></div>
 </section>
 
 <section id="tab-venues" hidden>
-  <h2>Venue directory — 108 evidenced venues</h2>
-  <p class="muted">Every venue verified 2026-12-06 against at least one fetched public source evidencing go-go / burlesque / cabaret / dance-night programming. This is the evidenced core, <b>not</b> all ~25,800 NYC nightlife establishments. 86/108 matched the SLA liquor-license universe.</p>
+  <h2>Venue directory — 108 evidenced venues · interactive 3D</h2>
+  <p class="muted">Every venue verified 2026-12-06 against at least one fetched public source evidencing go-go / burlesque / cabaret / dance-night programming. This is the evidenced core, <b>not</b> all ~25,800 NYC nightlife establishments. 86/108 matched the SLA liquor-license universe. Open any venue for its full description and a 3D schematic scene — drag to orbit, scroll to zoom.</p>
   <div class="controls">
     <input id="q" type="search" placeholder="Search name, neighbourhood, borough…" aria-label="Search venues">
     <select id="borough" aria-label="Borough"><option value="">All boroughs</option><option>Manhattan</option><option>Brooklyn</option><option>Queens</option><option>Bronx</option><option>Staten Island</option></select>
@@ -84,63 +94,56 @@ button.apply{background:var(--pink);color:#000;border:0;border-radius:8px;paddin
   <h2>Signals — Unverified, always</h2>
   <p class="muted">External gig leads (T1 official APIs · T2 venue-authorised · T3 polite public web · T4 dancer screenshots · T5 partner feeds) → extraction → entity resolution → dedupe → confidence score (≥0.85 auto-publish / 0.60–0.85 human review / &lt;0.60 discard). A Signal can only become a bookable gig through the normal gig-posting flow — never automatically.</p>
   <div id="rss" class="card">Loading RSS live run…</div>
+  <h3>Review queue (demo — stored in this browser)</h3>
+  <div id="signalQueue"></div>
 </section>
 
 <section id="tab-safety" hidden>
   <h2>Safety &amp; escrow (sandbox)</h2>
-  <div class="card"><h3>Check-ins &amp; panic / SOS</h3><p class="muted">Scheduled gig check-ins with overdue escalation, panic/SOS creating an in-app + admin-queue event, trusted contacts, and structured incident reports. External SMS/push notification is limited in V1 — push (FCM) is not live.</p></div>
-  <div class="card"><h3>Escrow — sandbox only</h3><p class="muted">Internal ledger simulation only. <b>No real processor, no real money, no cards, no bank transfers.</b> States: created → funded → released / disputed / refunded. Auto-release at check-out +2h; venue cancel &lt;24h = 20% fee; no-show = −10 FPR reliability.</p></div>
-  <div class="card"><h3>Portable reputation (FPR)</h3><p class="muted">Dancer-owned reputation, computed from FLUX bookings and exportable as JSON/CSV, with EuroActs &amp; Pole Position federation adapters (mock / adapter-ready in V1 — no live integration).</p></div>
+  <div class="card"><h3>Check-in</h3><p class="muted" id="checkinStatus">No check-in active.</p><p><button class="apply" id="startCheckin">Start check-in (demo, 2h)</button> <button class="ghost" id="endCheckin">End check-in</button></p></div>
+  <div class="card"><h3>Panic / SOS (demo)</h3><p class="muted">Records an incident in this browser only. In the real app this creates an in-app + admin-queue event; no SMS/push is sent from this page, and push (FCM) is not live in V1.</p><p><button class="apply" id="panicBtn">Panic / SOS (demo)</button></p></div>
+  <div class="card"><h3>Trusted contacts (this browser)</h3><ul id="contacts"></ul><div class="controls"><input id="contactName" placeholder="Name + phone, e.g. Alex +1 212-555-0100"><button class="ghost" id="addContact">Add contact</button></div></div>
+  <div class="card"><h3>Incident reports (this browser)</h3><ul id="incidents"></ul><div class="controls"><input id="incidentText" placeholder="What happened? (demo)"><button class="ghost" id="reportIncident">Report incident (demo)</button></div></div>
+  <div class="card" id="escrowBox"><h3>Escrow — sandbox only</h3><p class="muted">Internal ledger simulation only. <b>No real processor, no real money, no cards, no bank transfers.</b> States: created → funded → released / disputed / refunded. Auto-release at check-out +2h; venue cancel &lt;24h = 20% fee; no-show = −10 FPR reliability.</p><div id="escrowStatus"></div><p><button class="ghost" data-escrow-step="fund">Fund (sandbox)</button> <button class="ghost" data-escrow-step="release">Release</button> <button class="ghost" data-escrow-step="dispute">Dispute</button> <button class="ghost" data-escrow-step="refund">Refund</button> <button class="ghost" data-escrow-step="reset">Reset</button></p></div>
+  <div class="card"><h3>Portable reputation (FPR)</h3><p class="muted">Demo dancer: reliability 95, 20 completed gigs, 0 no-shows, styles go-go. Export is a local JSON download.</p><p><button class="ghost" id="exportFpr">Export FPR as JSON (demo)</button></p></div>
 </section>
 
 <section id="tab-download" hidden>
   <h2>Download Android — v1.2.0</h2>
   <p class="muted">Package <code>com.flux.nyc</code>, versionCode 4, versionName 1.2.0, minSdk 26, targetSdk 34. Release builds are signed with the <b>FLUX dev keystore only — re-sign before Play</b>. The debug APK is the safe evaluation install; the R8-minified release build was not runtime-tested (no KVM/emulator on the build host).</p>
-  <div class="card"><h3>Release assets</h3><p class="muted">Binaries are published as GitHub Release <b>v1.2.0</b> assets (not committed to git). After the release is created, the links below resolve to <code>releases/download/v1.2.0/…</code> on this repository.</p>
+  <div class="card"><h3>Release assets — live</h3>
   <ul>
-    <li><a href="#" data-asset="FluxApp-1.2.0-debug.apk">FluxApp-1.2.0-debug.apk</a> — 17,055,736 B · SHA-256 <code>7c1b633c…366590</code></li>
-    <li><a href="#" data-asset="FluxApp-1.2.0-release.apk">FluxApp-1.2.0-release.apk</a> — 1,541,738 B · SHA-256 <code>5caa698b…93d082</code></li>
-    <li><a href="#" data-asset="FluxApp-1.2.0-release.aab">FluxApp-1.2.0-release.aab</a> — 3,691,159 B · SHA-256 <code>f1235aac…1297f3f7a1</code></li>
+    <li><a href="https://github.com/Etienne0101-lab/FLUX/releases/download/v1.2.0/FluxApp-1.2.0-debug.apk">FluxApp-1.2.0-debug.apk</a> — 17,055,736 B · SHA-256 <code>7c1b633c5f9a9ed0d6fba1a4f518bf4632b100c2291111b06d2fefd5ac366590</code></li>
+    <li><a href="https://github.com/Etienne0101-lab/FLUX/releases/download/v1.2.0/FluxApp-1.2.0-release.apk">FluxApp-1.2.0-release.apk</a> — 1,541,738 B · SHA-256 <code>5caa698baeb70afa1a5b5f0b267b2f054bb7ce93f55c1edc401a4acfec93d082</code></li>
+    <li><a href="https://github.com/Etienne0101-lab/FLUX/releases/download/v1.2.0/FluxApp-1.2.0-release.aab">FluxApp-1.2.0-release.aab</a> — 3,691,159 B · SHA-256 <code>f1235aacb5411a12bbad9df02f1896762e1027489cab94b968a9761297f3f7a1</code></li>
   </ul>
-  <p class="muted">Full hashes: <a href="../SHA256SUMS.txt">SHA256SUMS.txt</a> · Packet contents: <a href="../PACKET_CONTENTS.md">PACKET_CONTENTS.md</a></p></div>
+  <p class="muted">Full hashes: <a href="../SHA256SUMS.txt">SHA256SUMS.txt</a> · Release page: <a href="https://github.com/Etienne0101-lab/FLUX/releases/tag/v1.2.0">v1.2.0</a> · Packet contents: <a href="../PACKET_CONTENTS.md">PACKET_CONTENTS.md</a></p></div>
   <div class="card"><h3>Run the backend locally</h3><p class="muted"><code>cd backend &amp;&amp; npm ci &amp;&amp; npm test</code> (31/31 Jest in v1.2.0) · <code>docker compose up</code> for Postgres/PostGIS + Redis + API. See <a href="../README.md">README.md</a> and <a href="../docs/DEPLOYMENT.md">docs/DEPLOYMENT.md</a>.</p></div>
+  <div class="card"><h3>Reset demo</h3><p class="muted">Clears applications, posted gigs, signal reviews, contacts, incidents and escrow state stored in this browser.</p><p><button class="ghost" id="resetDemo">Reset demo data</button></p></div>
 </section>
 
+<div id="venueModal" hidden role="dialog" aria-label="Venue 3D viewer">
+  <div class="modal-inner">
+    <p><button class="ghost" id="closeVenue">← Back to venues</button></p>
+    <div id="viewer3d" aria-label="Interactive 3D venue schematic"></div>
+    <div class="viewbtns">
+      <button class="ghost" data-view="overview">Overview</button>
+      <button class="ghost" data-view="stage">Stage</button>
+      <button class="ghost" data-view="floor">Dance floor</button>
+      <button class="ghost" data-view="bar">Bar</button>
+      <button class="ghost" data-view="top">Top</button>
+      <button class="ghost" id="viewerRotate">Auto-rotate: On</button>
+    </div>
+    <p class="muted" id="viewerNote"></p>
+    <div id="venueDetail"></div>
+  </div>
+</div>
+
 <footer>
-<p>FLUX v1.2.0 · Android: Kotlin + Jetpack Compose · Backend: Node + Express · Venue data built 2026-12-06 · Source: this repository · <a href="../docs/COMPLIANCE.md">Compliance</a> · <a href="../docs/VALIDATION.md">Validation</a> · Takedown: 72-hour SLA (see COMPLIANCE §4).</p>
-<p>Demo data is labelled as such throughout. No gig, venue, rate or Signal on this page is a real offer or a certification of legality.</p>
+<p>FLUX v1.2.0 Android · Web demo 1.3.0 (2026-12-09) · Backend: Node + Express · Venue data built 2026-12-06 · Source: this repository · <a href="../docs/COMPLIANCE.md">Compliance</a> · <a href="../docs/VALIDATION.md">Validation</a> · Takedown: 72-hour SLA (see COMPLIANCE §4).</p>
+<p>Demo data is labelled as such throughout. No gig, venue, rate or Signal on this page is a real offer or a certification of legality. 3D scenes are stylised schematics, not real interiors.</p>
 </footer>
 </main>
-<script>
-const DEMO_GIGS=[
- {venue:'industry-bar',title:'Industry Bar go-go night',pay:'$250 / night (demo)',when:'Friday · 10pm–2am'},
- {venue:'house-of-yes',title:'House of Yes go-go night',pay:'$250 / night (demo)',when:'Friday · 10pm–2am'},
- {venue:'icon-astoria',title:'Icon Astoria go-go night',pay:'$250 / night (demo)',when:'Friday · 10pm–2am'},
- {venue:'sin-city-cabaret',title:'Sin City Cabaret go-go night',pay:'$250 / night (demo)',when:'Friday · 10pm–2am'},
-];
-let VENUES=[];
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));$$('main section[id^="tab-"]').forEach(s=>s.hidden=s.id!=='tab-'+b.dataset.tab);});
-$$('.roles button').forEach(b=>b.onclick=()=>{$$('.roles button').forEach(x=>x.setAttribute('aria-pressed',x===b));
- const r=b.dataset.role;
- $('#roleNote').textContent=r==='Dancer'?'Dancer view: gigs matched to your boroughs, styles and availability. Apply is demo-only here — no booking is created.':r==='Venue'?'Venue view: post a gig, see applicants, fund escrow (sandbox). Posting is demo-only on this web page — use the Android app / API for real posting.':r==='Producer'?'Producer view: post multi-venue nights and track bookings. Posting is demo-only on this web page.':'Admin view: moderation, signal and dispute queues, Source Registry, takedown SLA. Admin actions are not available on this demo page.';});
-function venueById(id){return VENUES.find(v=>v.id===id)||{name:id,borough:'',neighborhood:'',address:'',categories:[],status:'unknown'};}
-function renderGigs(){
- $('#gigs').innerHTML=DEMO_GIGS.map(g=>{const v=venueById(g.venue);return `<article class="card"><h3>${g.title}</h3><p class="muted">${v.name} · ${v.neighborhood||''}, ${v.borough} · ${v.address||''}</p><p><span class="pill demo">Demo data</span>${v.categories.map(c=>`<span class="pill">${c}</span>`).join('')}<span class="pill">${g.when}</span> <b>${g.pay}</b></p><button class="apply" onclick="alert('Demo only — no booking is created from this web page.')">Apply (demo)</button></article>`;}).join('');
-}
-function renderVenues(){
- const q=($('#q').value||'').toLowerCase(), b=$('#borough').value, c=$('#category').value, s=$('#status').value;
- const list=VENUES.filter(v=>(!q||(v.name+' '+v.neighborhood+' '+v.borough+' '+(v.address||'')).toLowerCase().includes(q))&&(!b||v.borough===b)&&(!c||v.categories.includes(c))&&(!s||v.status===s));
- $('#count').textContent=list.length+' of '+VENUES.length+' venues shown';
- $('#venues').innerHTML=list.map(v=>`<article class="card"><h3>${v.name}</h3><p class="muted">${v.neighborhood||''}, ${v.borough} · ${v.address||'address not publicly listed'} · <span class="pill ${v.status}">${v.status}</span> <span class="pill">${v.confidence} confidence</span></p><p>${v.categories.map(x=>`<span class="pill">${x}</span>`).join('')}</p>${v.evidence&&v.evidence[0]?`<details><summary>Evidence — ${v.evidence[0].source_name}</summary><p class="muted">${v.evidence[0].claim} <a href="${v.evidence[0].source_url}" target="_blank" rel="noopener">Source</a> (accessed ${v.evidence[0].accessed_date||'2026-12-06'})</p>${v.notes?`<p class="muted">${v.notes}</p>`:''}</details>`:''}</article>`).join('')||'<p class="muted">No venues match — try clearing a filter.</p>';
-}
-['q','borough','category','status'].forEach(id=>document.getElementById(id).addEventListener('input',renderVenues));
-fetch('venues.json').then(r=>r.json()).then(d=>{VENUES=d.venues||[];const m=d._meta||{};
- $('#stats').innerHTML=[['108','venues in directory'],['96','active'],['51','Manhattan'],['24','Brooklyn'],['24','Queens'],['6','Bronx'],['3','Staten Island']].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
- renderGigs();renderVenues();}).catch(()=>{$('#venues').innerHTML='<p class="muted">Could not load venues.json — serve this folder over HTTP (GitHub Pages does this).</p>';renderGigs();});
-fetch('rss_snapshot.json').then(r=>r.json()).then(d=>{$('#rss').innerHTML=`<h3>RSS live run — ${d.fetched_at}</h3><p><b>${d.feeds_polled} feeds polled · ${d.items_fetched} items fetched · ${d.signals_published} Signals published · ${d.signals_to_review} to review · ${d.items_discarded} discarded</b></p><p class="muted">${d.note||'Zero dancer-relevant items in this run — the classifier correctly discarded general event/news items.'}</p><p>${(d.feeds||[]).map(f=>`<span class="pill">${f.name} · ${f.items}</span>`).join('')}</p><p><span class="pill unverified">All Signals: Unverified</span></p>`;}).catch(()=>{$('#rss').textContent='RSS snapshot unavailable.';});
-// Release asset links: filled in once the repo owner is known (releases/download/v1.2.0/…)
-document.querySelectorAll('[data-asset]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();alert('Release v1.2.0 assets are published when the GitHub Release is created — see apps/RELEASE_ASSETS.md for hashes.');});});
-</script>
+<script type="module" src="./app.js"></script>
 </body>
 </html>
