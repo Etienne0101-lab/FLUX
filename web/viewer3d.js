@@ -31,8 +31,12 @@ export function describeScene(v) {
   return parts.join(' ');
 }
 
-// Build a scene. Returns { scene, camera, controls, animate, dispose, setView }
-export async function buildViewer(container, venue) {
+// Build a scene. photoUrl (optional) is a real interior photo for this venue:
+// it is textured onto the back wall behind the stage and shown as a photo
+// panel by the caller. It does NOT make the room a reconstruction — the
+// geometry stays procedural, and the photo is one viewpoint, one date.
+// Returns { scene, camera, controls, animate, dispose, setView }
+export async function buildViewer(container, venue, photoUrl = null) {
   const THREE = await import('three');
   const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
   const pal = venuePalette(venue);
@@ -92,6 +96,17 @@ export async function buildViewer(container, venue) {
   }
   // Walls (back + one side, low, so the room stays readable)
   box(14, 2.6, 0.2, 0x23232e, 0, 1.3, -5);
+  // Photo-backed pilot: real interior photo as the back-wall texture.
+  if (photoUrl) {
+    try {
+      const tex = await new THREE.TextureLoader().loadAsync(photoUrl);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      const photoWall = new THREE.Mesh(new THREE.PlaneGeometry(12, 2.6),
+        new THREE.MeshBasicMaterial({ map: tex }));
+      photoWall.position.set(0, 1.3, -4.88);
+      scene.add(photoWall);
+    } catch (e) { console.warn('Photo texture failed, keeping schematic wall:', e); }
+  }
   box(0.2, 2.6, 10, 0x23232e, -7, 1.3, 0);
   if (venue.venue_type !== 'rooftop') box(14, 0.15, 10, 0x1a1a22, 0, 2.7, 0); // ceiling hint
 

@@ -12,6 +12,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 
 let VENUES = [];
 let RSS = null;
+let PHOTOS = {};
+function photoFor(id) { return PHOTOS[id] || null; }
 let state = loadState();
 function loadState() {
   try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { return {}; }
@@ -122,7 +124,7 @@ function renderVenues() {
   const list = VENUES.filter(v => (!q || (v.name + ' ' + v.neighborhood + ' ' + v.borough + ' ' + (v.address || '')).toLowerCase().includes(q)) && (!b || v.borough === b) && (!c || v.categories.includes(c)) && (!s || v.status === s));
   $('#count').textContent = list.length + ' of ' + VENUES.length + ' venues shown';
   $('#venues').innerHTML = list.map(v => `<article class="card"><h3>${esc(v.name)}</h3>
-    <p class="muted">${esc(v.neighborhood || '')}, ${esc(v.borough)} · ${esc(v.address || 'address not publicly listed')} · <span class="pill ${v.status}">${esc(v.status)}</span> <span class="pill">${esc(v.confidence)} confidence</span></p>
+    <p class="muted">${esc(v.neighborhood || '')}, ${esc(v.borough)} · ${esc(v.address || 'address not publicly listed')} · <span class="pill ${v.status}">${esc(v.status)}</span> <span class="pill">${esc(v.confidence)} confidence</span>${photoFor(v.id) ? ' <span class="pill demo">Photo-backed pilot</span>' : ''}</p>
     <p>${v.categories.map(x => `<span class="pill">${esc(x)}</span>`).join('')}</p>
     <p><button class="apply" data-open="${v.id}">3D view + full description</button></p></article>`).join('') || '<p class="muted">No venues match — try clearing a filter.</p>';
   $$('#venues [data-open]').forEach(btn => btn.onclick = () => openVenue(btn.dataset.open));
@@ -136,7 +138,11 @@ function venueDetailHTML(v) {
   if (!v.website) missing.push('website');
   if (!Object.keys(v.socials || {}).length) missing.push('social handles');
   missing.push('capacity', 'opening hours', 'rates', 'interior photos / floor plan');
+  const photo = photoFor(v.id);
+  const photoHTML = photo ? `<figure style="margin:12px 0"><img src="${esc(photo.file)}" alt="${esc(photo.caption)}" style="width:100%;border-radius:12px;border:1px solid var(--border)"><figcaption class="muted">Real interior photo — ${esc(photo.caption)}. Source: <a href="${esc(photo.source_url)}" target="_blank" rel="noopener">${esc(photo.source_name)}</a>. ${esc(photo.license)}. This is one viewpoint, one date — not a 3D scan or a complete interior. The 3D scene below textures this photo onto the back wall of a procedural room.</figcaption></figure>` : '<p class="muted">No real interior photo in the pilot for this venue — the 3D scene is schematic-only.</p>';
   return `<h3>${esc(v.name)}</h3>
+  ${photo ? '<p><span class="pill demo">Photo-backed pilot venue</span></p>' : ''}
+  ${photoHTML}
   <p class="muted">${esc(v.neighborhood || '')}, ${esc(v.borough)} · ${esc(v.address || 'Address not publicly listed — never guessed.')}</p>
   <p><span class="pill ${v.status}">${esc(v.status)}</span> <span class="pill">${esc(v.confidence)} confidence</span> <span class="pill">${esc(v.venue_type)}</span> ${v.categories.map(x => `<span class="pill">${esc(x)}</span>`).join('')}</p>
   <dl class="facts">
@@ -158,10 +164,11 @@ async function openVenue(id) {
   $('#venueDetail').innerHTML = venueDetailHTML(v);
   $('#viewerNote').textContent = 'Loading 3D scene… drag to orbit, scroll to zoom. Schematic only — not the real interior.';
   const container = $('#viewer3d');
+  const photo = photoFor(v.id);
   try {
     if (viewer) viewer.dispose();
-    viewer = await buildViewer(container, v);
-    $('#viewerNote').textContent = '3D schematic loaded. Drag to orbit, scroll to zoom, or use a preset view.';
+    viewer = await buildViewer(container, v, photo ? photo.file : null);
+    $('#viewerNote').textContent = photo ? 'Photo-backed 3D loaded: the real interior photo is textured onto the back wall behind the procedural stage, dance floor and bar. Drag to orbit, scroll to zoom, or use a preset view. This is not a reconstruction of the real room.' : '3D schematic loaded. Drag to orbit, scroll to zoom, or use a preset view.';
   } catch (e) {
     const c = document.createElement('canvas');
     c.style.width = '100%'; c.style.height = '360px';
@@ -255,4 +262,5 @@ fetch('venues.json').then(r => r.json()).then(d => {
   renderGigs(); renderVenues(); renderPostGigForm(); renderSignals(); renderSafety();
 }).catch(() => { $('#venues').innerHTML = '<p class="muted">Could not load venues.json — serve this folder over HTTP (GitHub Pages does this).</p>'; renderGigs(); });
 fetch('rss_snapshot.json').then(r => r.json()).then(d => { RSS = d; renderSignals(); }).catch(() => renderSignals());
+fetch('photos.json').then(r => r.json()).then(d => { PHOTOS = Object.fromEntries((d.photos || []).map(p => [p.venue_id, p])); renderVenues(); }).catch(() => {});
 $('#resetDemo').onclick = () => { if (confirm('Clear all demo data stored in this browser?')) { localStorage.removeItem(STORE_KEY); location.reload(); } };
